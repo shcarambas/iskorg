@@ -1,11 +1,8 @@
 import { openResetPasswordModal } from '../components/modals.js';
 import { icon } from '../icons.js';
-import { appState, escapeHtml, getMemberScopeLabel, getRoleBadgeLabel, getRoleLabel, isOrgLeader, notify, parseJsonResponse, renderAvatar, showToast } from '../state.js';
+import { appState, escapeHtml, getRoleLabel, isOrgLeader, notify, parseJsonResponse, showToast } from '../state.js';
 
 export function renderLanding() {
-  const members = appState.data?.members || [];
-  const activeDemos = members.filter((m) => !m.isOffboarded).slice(0, 6);
-
   return `
     <div class="landing-page">
       <header class="landing-nav">
@@ -69,26 +66,6 @@ export function renderLanding() {
             ${icon('shield', 15)} Continue with UP Diliman SSO (@up.edu.ph)
           </button>
 
-          <div class="divider-text">Instant Demo Role Access</div>
-
-          <div class="flex-col gap-2">
-            ${activeDemos.map((m) => {
-              const scope = getMemberScopeLabel(m);
-              return `
-                <button class="btn w-full justify-between" data-demo-user="${m.id}" style="padding:7px 10px;">
-                  <span class="flex items-center gap-2 truncate">
-                    ${renderAvatar(m, '', 'width:24px;height:24px;font-size:10px;')}
-                    <span class="text-xs font-semibold">${escapeHtml(m.name)}</span>
-                    ${scope ? `<span class="text-xs text-muted truncate">· ${escapeHtml(scope)}</span>` : ''}
-                  </span>
-                  <span class="badge" style="font-size:10.5px;">${escapeHtml(getRoleBadgeLabel(m))}</span>
-                </button>
-              `;
-            }).join('')}
-          </div>
-          <div class="text-xs text-muted mt-3">
-            Tip: Try logging in as offboarded alumni <code>taylor.swift@up.edu.ph</code> to test immediate access revocation.
-          </div>
           <div class="mt-3" style="padding-top:10px;border-top:1px solid var(--border);text-align:center;">
             <button class="btn btn-ghost btn-sm w-full" id="btn-card-register">
               New organization? Apply for dashboard access ${icon('arrowRight', 13)}
@@ -160,11 +137,5 @@ export function bindLandingEvents() {
 
   document.getElementById('landing-quick-enter')?.addEventListener('click', () => {
     performLogin({ memberId: 'u-maya' });
-  });
-
-  document.querySelectorAll('[data-demo-user]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      performLogin({ memberId: btn.getAttribute('data-demo-user') });
-    });
   });
 }

@@ -157,7 +157,8 @@ function renderAppShell() {
 
   return `
     <div class="app-shell">
-      <aside class="sidebar ${appState.sidebarCollapsed ? 'collapsed' : ''}">
+      ${appState.mobileMenuOpen ? '<div class="mobile-sidebar-backdrop" id="mobile-sidebar-backdrop"></div>' : ''}
+      <aside class="sidebar ${appState.sidebarCollapsed ? 'collapsed' : ''} ${appState.mobileMenuOpen ? 'mobile-open' : ''}">
         <div class="sidebar-brand">
           <div class="brand-mark">
             <img src="/assets/logo-icon.png" alt="IskOrg" class="brand-logo-img" />
@@ -239,10 +240,13 @@ function renderAppShell() {
       <div class="main-column">
         <header class="topbar">
           <div class="topbar-left">
+            <button class="btn btn-ghost btn-icon mobile-menu-btn" id="btn-mobile-menu" aria-label="Open navigation menu" title="Menu">
+              ${icon('sidebar', 18)}
+            </button>
             <span class="dept-pill badge-accent">
               ${themeDept ? escapeHtml(themeDept.name) : 'All Departments'}
             </span>
-            <span class="text-xs text-muted truncate" style="display:inline-flex;align-items:center;gap:6px;">
+            <span class="text-xs text-muted truncate topbar-user-meta" style="display:inline-flex;align-items:center;gap:6px;">
               Logged in as <strong>${escapeHtml(user.name)}</strong>${user.nickname ? ` ("${escapeHtml(user.nickname)}")` : ''} (${escapeHtml(user.roleTitle)})
             </span>
           </div>
@@ -316,8 +320,22 @@ function renderAppShell() {
 function bindAppShellEvents() {
   const user = getCurrentUser();
 
+  document.getElementById('btn-mobile-menu')?.addEventListener('click', () => {
+    appState.mobileMenuOpen = !appState.mobileMenuOpen;
+    notify();
+  });
+
+  document.getElementById('mobile-sidebar-backdrop')?.addEventListener('click', () => {
+    appState.mobileMenuOpen = false;
+    notify();
+  });
+
   document.getElementById('btn-toggle-sidebar')?.addEventListener('click', () => {
-    appState.sidebarCollapsed = !appState.sidebarCollapsed;
+    if (window.innerWidth <= 768) {
+      appState.mobileMenuOpen = false;
+    } else {
+      appState.sidebarCollapsed = !appState.sidebarCollapsed;
+    }
     notify();
   });
 
@@ -333,6 +351,7 @@ function bindAppShellEvents() {
       appState.route = nextRoute;
       appState.notifOpen = false;
       appState.launcherOpen = false;
+      appState.mobileMenuOpen = false;
       if (appState.route === 'drive') {
         appState.driveData = null;
       } else if (appState.route === 'chat') {
@@ -467,6 +486,7 @@ function bindAppShellEvents() {
   document.getElementById('btn-sign-out')?.addEventListener('click', () => {
     appState.screen = 'landing';
     appState.notifOpen = false;
+    appState.mobileMenuOpen = false;
     disconnectWorkspaceSocket();
     notify();
   });

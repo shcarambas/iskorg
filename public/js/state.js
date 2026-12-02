@@ -4,6 +4,7 @@ export const appState = {
   screen: 'landing', // 'landing' | 'app'
   route: 'dashboard', // 'dashboard' | 'calendar' | 'partnerships' | 'libraries' | 'budgets' | 'profile' | 'admin' | 'drive'
   sidebarCollapsed: false,
+  mobileMenuOpen: false,
   currentUserId: 'u-maya',
   execomView: 'master', // 'master' | departmentId
   notifOpen: false,

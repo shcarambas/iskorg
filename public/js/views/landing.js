@@ -18,9 +18,6 @@ export function renderLanding() {
           <button class="btn" id="btn-go-register">
             Register Organization
           </button>
-          <button class="btn btn-primary" id="landing-quick-enter">
-            Open Workspace ${icon('arrowRight', 14)}
-          </button>
         </div>
       </header>
 
@@ -134,8 +131,4 @@ export function bindLandingEvents() {
 
   document.getElementById('btn-go-register')?.addEventListener('click', openRegister);
   document.getElementById('btn-card-register')?.addEventListener('click', openRegister);
-
-  document.getElementById('landing-quick-enter')?.addEventListener('click', () => {
-    performLogin({ memberId: 'u-maya' });
-  });
 }

@@ -1959,6 +1959,22 @@ html, body {
     flex-wrap: wrap;
   }
 
+  .landing-nav > .flex {
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+
+  .landing-nav-actions {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .landing-nav-actions .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+
   .landing-hero-centered {
     padding: 12px 14px 40px;
   }

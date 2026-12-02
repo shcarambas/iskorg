@@ -14,7 +14,7 @@ export function renderRegistration() {
             <div class="text-xs text-muted">Student Organization OS</div>
           </div>
         </div>
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-3 landing-nav-actions">
           <span class="badge badge-accent">AY 2026–2027 · UP Diliman</span>
           <button class="btn" id="btn-reg-back-login">
             ${icon('arrowLeft', 14)} Back to Sign In

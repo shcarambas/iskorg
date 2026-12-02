@@ -26,6 +26,30 @@ module IskOrg
       end.compact.uniq
     end
 
+    def self.parse_recipient_inputs(db, member_input, external_input)
+      member_ids = resolve_member_ids(db, member_input)
+      external_emails = []
+      invalid_tokens = []
+
+      raw_items = external_input.is_a?(Array) ? external_input : external_input.to_s.split(/[,;\n]+/)
+      raw_items.each do |raw|
+        s = raw.to_s.strip
+        next if s.empty?
+
+        found = (db['members'] || []).find { |m| !m['isOffboarded'] && m['email'].to_s.downcase == s.downcase }
+        if found
+          member_ids << found['id'] unless member_ids.include?(found['id'])
+        elsif s.match?(/\A[^@\s]+@[^@\s]+\.[^@\s]+\z/)
+          email = s.downcase
+          external_emails << email unless external_emails.include?(email)
+        else
+          invalid_tokens << s
+        end
+      end
+
+      [member_ids.uniq, external_emails.uniq, invalid_tokens.uniq]
+    end
+
     def self.serialize_attachments(db, actor, file_ids)
       Array(file_ids).map do |fid|
         f = (db['driveFiles'] || []).find { |df| df['id'] == fid && !df['trashed'] }
@@ -45,6 +69,8 @@ module IskOrg
       sender = member_lookup(db, mail['fromId'])
       to_members = (mail['toIds'] || []).map { |id| member_lookup(db, id) }.compact
       cc_members = (mail['ccIds'] || []).map { |id| member_lookup(db, id) }.compact
+      ext_to = (mail['externalTo'] || []).map { |email| { 'id' => nil, 'name' => email, 'email' => email, 'external' => true } }
+      ext_cc = (mail['externalCc'] || []).map { |email| { 'id' => nil, 'name' => email, 'email' => email, 'external' => true } }
 
       mail.merge(
         'folder' => user_state['folder'],
@@ -52,8 +78,10 @@ module IskOrg
         'fromName' => sender ? sender['name'] : 'Unknown',
         'fromEmail' => sender ? sender['email'] : '',
         'fromInitials' => sender ? sender['avatarInitials'] : '?',
-        'toList' => to_members.map { |m| { 'id' => m['id'], 'name' => m['name'], 'email' => m['email'] } },
-        'ccList' => cc_members.map { |m| { 'id' => m['id'], 'name' => m['name'], 'email' => m['email'] } },
+        'toList' => to_members.map { |m| { 'id' => m['id'], 'name' => m['name'], 'email' => m['email'], 'external' => false } } + ext_to,
+        'ccList' => cc_members.map { |m| { 'id' => m['id'], 'name' => m['name'], 'email' => m['email'], 'external' => false } } + ext_cc,
+        'externalTo' => mail['externalTo'] || [],
+        'externalCc' => mail['externalCc'] || [],
         'attachments' => serialize_attachments(db, actor, mail['attachmentFileIds']),
         'snippet' => mail['body'].to_s.gsub(/\s+/, ' ').strip[0, 110]
       )
@@ -190,8 +218,13 @@ module IskOrg
     def self.handle_save_draft(db, actor, req, res)
       body = parse_body(req)
       draft_id = body['draftId'].to_s
-      to_ids = resolve_member_ids(db, body['toIds'])
-      cc_ids = resolve_member_ids(db, body['ccIds'])
+      to_ids, external_to, invalid_to = parse_recipient_inputs(db, body['toIds'], body['externalTo'])
+      cc_ids, external_cc, invalid_cc = parse_recipient_inputs(db, body['ccIds'], body['externalCc'])
+      invalid_all = (invalid_to + invalid_cc).uniq
+      unless invalid_all.empty?
+        json_response(res, 400, { error: "Invalid email address: #{invalid_all.join(', ')}" })
+        return
+      end
       subject = body['subject'].to_s.strip
       text = body['body'].to_s
       attachments = Array(body['attachmentFileIds']).map(&:to_s).reject(&:empty?).uniq
@@ -202,6 +235,8 @@ module IskOrg
         if existing
           existing['toIds'] = to_ids
           existing['ccIds'] = cc_ids
+          existing['externalTo'] = external_to
+          existing['externalCc'] = external_cc
           existing['subject'] = subject.empty? ? '(No Subject)' : subject
           existing['body'] = text
           existing['attachmentFileIds'] = attachments
@@ -220,6 +255,8 @@ module IskOrg
         'fromId' => actor['id'],
         'toIds' => to_ids,
         'ccIds' => cc_ids,
+        'externalTo' => external_to,
+        'externalCc' => external_cc,
         'subject' => subject.empty? ? '(No Subject)' : subject,
         'body' => text,
         'attachmentFileIds' => attachments,
@@ -237,12 +274,22 @@ module IskOrg
 
     def self.handle_send(db, actor, req, res, ws_hub)
       body = parse_body(req)
-      to_ids = resolve_member_ids(db, body['toIds'])
-      cc_ids = resolve_member_ids(db, body['ccIds']) - to_ids
-      all_recipients = (to_ids + cc_ids).uniq
+      to_ids, external_to, invalid_to = parse_recipient_inputs(db, body['toIds'], body['externalTo'])
+      raw_cc_ids, raw_ext_cc, invalid_cc = parse_recipient_inputs(db, body['ccIds'], body['externalCc'])
+      cc_ids = raw_cc_ids - to_ids
+      external_cc = raw_ext_cc - external_to
+      invalid_all = (invalid_to + invalid_cc).uniq
 
-      if all_recipients.empty?
-        json_response(res, 400, { error: 'At least one active @up.edu.ph recipient is required.' })
+      unless invalid_all.empty?
+        json_response(res, 400, { error: "Invalid email address: #{invalid_all.join(', ')}" })
+        return
+      end
+
+      all_recipients = (to_ids + cc_ids).uniq
+      all_external = (external_to + external_cc).uniq
+
+      if all_recipients.empty? && all_external.empty?
+        json_response(res, 400, { error: 'At least one recipient (internal member or external email) is required.' })
         return
       end
 
@@ -270,6 +317,8 @@ module IskOrg
       if mail
         mail['toIds'] = to_ids
         mail['ccIds'] = cc_ids
+        mail['externalTo'] = external_to
+        mail['externalCc'] = external_cc
         mail['subject'] = subject
         mail['body'] = text
         mail['attachmentFileIds'] = attachments
@@ -282,6 +331,8 @@ module IskOrg
           'fromId' => actor['id'],
           'toIds' => to_ids,
           'ccIds' => cc_ids,
+          'externalTo' => external_to,
+          'externalCc' => external_cc,
           'subject' => subject,
           'body' => text,
           'attachmentFileIds' => attachments,
@@ -310,7 +361,9 @@ module IskOrg
         ) unless rid == actor['id']
       end
 
-      add_audit(db, actor['name'], 'Sent Internal Mail', "#{subject} → #{all_recipients.length} recipient(s)", 'Mail')
+      total_count = all_recipients.length + all_external.length
+      ext_note = all_external.empty? ? '' : " (#{all_external.length} external)"
+      add_audit(db, actor['name'], 'Sent Mail', "#{subject} → #{total_count} recipient(s)#{ext_note}", 'Mail')
       save_db(db)
 
       notify_targets = all_recipients.reject { |rid| rid == actor['id'] }

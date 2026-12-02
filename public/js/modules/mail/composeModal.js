@@ -14,6 +14,8 @@ export function openComposeMailModal(preset = {}) {
   const activeMembers = (appState.data?.members || []).filter((m) => !m.isOffboarded && m.id !== user.id);
   const selectedTo = new Set(preset.toIds || []);
   const selectedCc = new Set(preset.ccIds || []);
+  let currentExternalTo = Array.isArray(preset.externalTo) ? preset.externalTo.join(', ') : (preset.externalTo || '');
+  let currentExternalCc = Array.isArray(preset.externalCc) ? preset.externalCc.join(', ') : (preset.externalCc || '');
   let attachments = (preset.attachments || []).map((a) => ({ id: a.id, name: a.name }));
   let currentSubject = preset.subject || '';
   let currentBody = preset.body || '';
@@ -35,7 +37,7 @@ export function openComposeMailModal(preset = {}) {
         <div class="modal-panel modal-lg" role="dialog" aria-modal="true">
           <div class="modal-header">
             <div class="flex items-center gap-2">
-              <span class="badge badge-accent">${icon('mail', 13)} ${escapeHtml(preset.modeTitle || 'Compose Internal Mail')}</span>
+              <span class="badge badge-accent">${icon('mail', 13)} ${escapeHtml(preset.modeTitle || 'Compose Mail')}</span>
               <span class="text-xs text-muted">From: ${escapeHtml(user.email)}</span>
             </div>
             <button class="btn btn-ghost btn-icon" data-close-modal>${icon('x', 16)}</button>
@@ -44,7 +46,7 @@ export function openComposeMailModal(preset = {}) {
           <div class="modal-body flex-col gap-3">
             <div class="grid-2" style="gap:10px;">
               <div>
-                <label class="text-xs font-semibold text-secondary">To (@up.edu.ph)</label>
+                <label class="text-xs font-semibold text-secondary">Org Members — To</label>
                 <div class="card mt-1" style="padding:8px;max-height:118px;overflow-y:auto;">
                   ${activeMembers.map((m) => `
                     <label class="flex items-center gap-2 text-xs" style="padding:3px 2px;cursor:pointer;">
@@ -56,7 +58,7 @@ export function openComposeMailModal(preset = {}) {
                 </div>
               </div>
               <div>
-                <label class="text-xs font-semibold text-secondary">CC (Optional)</label>
+                <label class="text-xs font-semibold text-secondary">Org Members — CC (Optional)</label>
                 <div class="card mt-1" style="padding:8px;max-height:118px;overflow-y:auto;">
                   ${activeMembers.map((m) => `
                     <label class="flex items-center gap-2 text-xs" style="padding:3px 2px;cursor:pointer;">
@@ -69,6 +71,17 @@ export function openComposeMailModal(preset = {}) {
               </div>
             </div>
 
+            <div class="grid-2" style="gap:10px;">
+              <div>
+                <label class="text-xs font-semibold text-secondary" for="mc-ext-to">External Email(s) — To (Optional)</label>
+                <input id="mc-ext-to" class="input mt-1" value="${escapeHtml(currentExternalTo)}" placeholder="partner@company.com, guest@gmail.com" />
+              </div>
+              <div>
+                <label class="text-xs font-semibold text-secondary" for="mc-ext-cc">External Email(s) — CC (Optional)</label>
+                <input id="mc-ext-cc" class="input mt-1" value="${escapeHtml(currentExternalCc)}" placeholder="cc@company.com" />
+              </div>
+            </div>
+
             <div>
               <label class="text-xs font-semibold text-secondary" for="mc-subject">Subject</label>
               <input id="mc-subject" class="input mt-1" value="${escapeHtml(currentSubject)}" placeholder="e.g., UP Fair 2026 Logistics Update" />
@@ -76,7 +89,7 @@ export function openComposeMailModal(preset = {}) {
 
             <div>
               <label class="text-xs font-semibold text-secondary" for="mc-body">Message</label>
-              <textarea id="mc-body" class="textarea mt-1" rows="6" placeholder="Write your message to UP Diliman teammates...">${escapeHtml(currentBody)}</textarea>
+              <textarea id="mc-body" class="textarea mt-1" rows="6" placeholder="Write your message (internal or external)...">${escapeHtml(currentBody)}</textarea>
             </div>
 
             <div>
@@ -123,6 +136,8 @@ export function openComposeMailModal(preset = {}) {
     function syncFields() {
       currentSubject = document.getElementById('mc-subject')?.value || '';
       currentBody = document.getElementById('mc-body')?.value || '';
+      currentExternalTo = document.getElementById('mc-ext-to')?.value || '';
+      currentExternalCc = document.getElementById('mc-ext-cc')?.value || '';
       selectedTo.clear();
       document.querySelectorAll('.mc-to:checked').forEach((c) => selectedTo.add(c.value));
       selectedCc.clear();
@@ -170,6 +185,8 @@ export function openComposeMailModal(preset = {}) {
           draftId: preset.draftId || null,
           toIds: Array.from(selectedTo),
           ccIds: Array.from(selectedCc),
+          externalTo: currentExternalTo,
+          externalCc: currentExternalCc,
           subject: currentSubject,
           body: currentBody,
           attachmentFileIds: attachments.map((a) => a.id),
@@ -189,13 +206,15 @@ export function openComposeMailModal(preset = {}) {
           draftId: preset.draftId || null,
           toIds: Array.from(selectedTo),
           ccIds: Array.from(selectedCc),
+          externalTo: currentExternalTo,
+          externalCc: currentExternalCc,
           subject: currentSubject,
           body: currentBody,
           attachmentFileIds: attachments.map((a) => a.id),
           inReplyToId: preset.inReplyToId || null
         });
         closeModal();
-        showToast('Internal mail sent (recipients notified).');
+        showToast('Mail sent!');
       } catch (err) {
         showToast(err.message, 'error');
       }

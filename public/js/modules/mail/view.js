@@ -46,7 +46,7 @@ export function renderMail() {
           <h1 class="text-xl font-bold" style="margin:0;">IskOrg Mail</h1>
           <span class="badge badge-accent">${escapeHtml(user.email)}</span>
         </div>
-        <div class="text-xs text-muted mt-1">Internal UP Diliman messaging with threads, Drive attachments, and unread tracking</div>
+        <div class="text-xs text-muted mt-1">Org &amp; external messaging with threads, Drive attachments, and unread tracking</div>
       </div>
       <div class="flex items-center gap-2">
         <input id="mail-search-input" class="input" style="width:220px;" value="${escapeHtml(appState.mailSearch)}" placeholder="Search subject, sender, body..." />
@@ -102,8 +102,8 @@ export function renderMail() {
               <h3 class="text-base font-bold" style="margin:0;">${escapeHtml(activeMail.subject)}</h3>
               <div class="text-xs text-muted mt-1">
                 From <strong>${escapeHtml(activeMail.fromName)}</strong> (${escapeHtml(activeMail.fromEmail)})
-                · To: ${(activeMail.toList || []).map((t) => escapeHtml(t.name)).join(', ') || 'None'}
-                ${(activeMail.ccList || []).length > 0 ? ` · CC: ${activeMail.ccList.map((c) => escapeHtml(c.name)).join(', ')}` : ''}
+                · To: ${(activeMail.toList || []).map((t) => `${escapeHtml(t.name)}${t.external ? ' <span class="badge">External</span>' : ''}`).join(', ') || 'None'}
+                ${(activeMail.ccList || []).length > 0 ? ` · CC: ${activeMail.ccList.map((c) => `${escapeHtml(c.name)}${c.external ? ' <span class="badge">External</span>' : ''}`).join(', ')}` : ''}
               </div>
             </div>
 
@@ -206,6 +206,8 @@ export function bindMailEvents() {
       draftId: activeMail.id,
       toIds: activeMail.toIds,
       ccIds: activeMail.ccIds,
+      externalTo: activeMail.externalTo || [],
+      externalCc: activeMail.externalCc || [],
       subject: activeMail.subject === '(No Subject)' ? '' : activeMail.subject,
       body: activeMail.body,
       attachments: activeMail.attachments
@@ -219,6 +221,7 @@ export function bindMailEvents() {
     openComposeMailModal({
       modeTitle: 'Reply',
       toIds: replyTarget,
+      externalTo: activeMail.fromId === user.id ? (activeMail.externalTo || []) : [],
       subject: subj,
       inReplyToId: activeMail.id,
       body: `\n\n--- On ${formatDate(activeMail.createdAt)}, ${activeMail.fromName} wrote: ---\n${activeMail.body}`

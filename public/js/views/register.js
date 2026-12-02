@@ -3,6 +3,8 @@ import { appState, escapeHtml, notify, parseJsonResponse, showToast } from '../s
 
 export function renderRegistration() {
   const submittedApp = appState.lastOrgApplication || null;
+  const lookupResults = appState.orgAppLookupResults;
+  const statusBadgeCls = (st) => (st === 'Approved' ? 'badge-success' : st === 'Declined' ? 'badge-danger' : 'badge-warning');
 
   return `
     <div class="landing-page">
@@ -23,13 +25,16 @@ export function renderRegistration() {
       </header>
 
       <main class="landing-hero" style="align-items:flex-start;">
-        <div>
-          <span class="badge badge-accent mb-3">${icon('shield', 12)} Organization Onboarding</span>
-          <h1 class="landing-headline" style="margin-top:8px;">Apply for Dashboard Access</h1>
-          <p class="landing-sub" style="font-size:16px;margin-bottom:18px;">
-            Register your student organization to get a dedicated IskOrg workspace. Once approved, your <strong>President</strong> and <strong>Assistant Vice Presidents (AVPs)</strong> can add members directly by linking their <code>@up.edu.ph</code> UP Mail.
-          </p>
-          <div class="card card-body" style="max-width:460px;">
+        <div class="flex-col gap-4">
+          <div>
+            <span class="badge badge-accent mb-3">${icon('shield', 12)} Organization Onboarding</span>
+            <h1 class="landing-headline" style="margin-top:8px;">Apply for Dashboard Access</h1>
+            <p class="landing-sub" style="font-size:16px;margin-bottom:0;">
+              Register your student organization to get a dedicated IskOrg workspace. Once approved, your <strong>President</strong> and <strong>Assistant Vice Presidents (AVPs)</strong> can add members directly by linking their <code>@up.edu.ph</code> UP Mail.
+            </p>
+          </div>
+
+          <div class="card card-body" style="max-width:480px;">
             <div class="text-xs font-bold text-muted mb-2" style="text-transform:uppercase;">How Onboarding Works</div>
             <div class="flex-col gap-2 text-sm text-secondary">
               <div><strong>1. Submit Org Application:</strong> Provide your organization details and President's UP Mail.</div>
@@ -37,17 +42,52 @@ export function renderRegistration() {
               <div><strong>3. Add Members via UP Mail:</strong> The President and AVPs invite and assign members in <strong>Admin Controls</strong> using their <code>@up.edu.ph</code> email.</div>
             </div>
           </div>
+
+          <div class="card card-body" style="max-width:480px;">
+            <div class="flex items-center justify-between mb-2">
+              <div class="text-xs font-bold text-muted" style="text-transform:uppercase;">Check Application Status</div>
+              <span class="badge">Live Status</span>
+            </div>
+            <div class="text-xs text-muted mb-2">Enter your Application ID (e.g. <code>orgapp-...</code>), President UP Mail, or Organization Name.</div>
+            <form id="org-status-form" class="flex items-center gap-2" style="flex-wrap:wrap;">
+              <input id="reg-status-query" class="input" style="flex:1;min-width:180px;" value="${escapeHtml(appState.orgAppLookupQuery || '')}" placeholder="Application ID, UP Mail, or Org Name..." />
+              <button type="submit" class="btn btn-primary btn-sm" id="btn-check-app-status">${icon('search', 13)} Check Status</button>
+            </form>
+            ${lookupResults !== null ? `
+              <div class="flex-col gap-2 mt-3">
+                ${lookupResults.length === 0 ? `
+                  <div class="text-xs text-muted" style="padding:8px;background:var(--bg-hover);border-radius:6px;">
+                    No matching organization applications found.
+                  </div>
+                ` : lookupResults.map((app) => `
+                  <div class="card" style="padding:10px 12px;background:var(--bg-hover);">
+                    <div class="flex items-center justify-between gap-2" style="flex-wrap:wrap;">
+                      <div>
+                        <span class="font-semibold text-sm">${escapeHtml(app.orgName)}</span>
+                        <span class="badge mono">${escapeHtml(app.id)}</span>
+                      </div>
+                      <span class="badge ${statusBadgeCls(app.status)}">${escapeHtml(app.status)}</span>
+                    </div>
+                    <div class="text-xs text-muted mt-1">
+                      ${escapeHtml(app.presidentName)} (<code>${escapeHtml(app.presidentEmail)}</code>) · ${escapeHtml(app.campus)}
+                    </div>
+                    ${app.resolvedBy ? `<div class="text-xs text-muted mt-1">Reviewed by ${escapeHtml(app.resolvedBy)}</div>` : ''}
+                  </div>
+                `).join('')}
+              </div>
+            ` : ''}
+          </div>
         </div>
 
         <div class="login-card" style="max-width:480px;width:100%;">
           ${submittedApp ? `
             <div class="flex items-center gap-2 mb-3">
-              <span class="badge badge-success">${icon('check', 12)} Application Submitted</span>
+              <span class="badge ${statusBadgeCls(submittedApp.status)}">${icon('check', 12)} ${escapeHtml(submittedApp.status)}</span>
               <span class="badge mono">${escapeHtml(submittedApp.id)}</span>
             </div>
             <h2 class="text-lg font-bold" style="margin:0 0 6px;">${escapeHtml(submittedApp.orgName)}</h2>
             <p class="text-sm text-secondary mb-4">
-              Your application for dashboard access is now <strong>${escapeHtml(submittedApp.status)}</strong>. Once approved, <strong>${escapeHtml(submittedApp.presidentName)}</strong> (<code>${escapeHtml(submittedApp.presidentEmail)}</code>) and department AVPs can add members linked to their UP Mail inside Admin Controls.
+              Your application for dashboard access is currently <strong>${escapeHtml(submittedApp.status)}</strong>. Save your Application ID (<code>${escapeHtml(submittedApp.id)}</code>) to track updates anytime using <strong>Check Application Status</strong>. Once approved, <strong>${escapeHtml(submittedApp.presidentName)}</strong> (<code>${escapeHtml(submittedApp.presidentEmail)}</code>) and department AVPs can add members linked to their UP Mail inside Admin Controls.
             </p>
             <div class="flex gap-2" style="flex-wrap:wrap;">
               <button class="btn btn-primary" id="btn-reg-done-login">Return to Sign In</button>
@@ -67,7 +107,7 @@ export function renderRegistration() {
             <form id="org-register-form" class="flex-col gap-3">
               <div>
                 <label class="text-xs font-semibold text-secondary" for="reg-org-name">Organization Name</label>
-                <input id="reg-org-name" class="input mt-1" placeholder="e.g., UP Diliman Junior Marketing Association" required />
+                <input id="reg-org-name" class="input mt-1" placeholder="e.g., UP Business Administration Council" required />
               </div>
 
               <div class="grid-2">
@@ -139,6 +179,24 @@ export function bindRegistrationEvents() {
     notify();
   });
 
+  document.getElementById('org-status-form')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const q = (document.getElementById('reg-status-query')?.value || '').trim();
+    appState.orgAppLookupQuery = q;
+    try {
+      const res = await fetch(`/api/org-applications?q=${encodeURIComponent(q)}`);
+      const json = await parseJsonResponse(res, '/api/org-applications');
+      if (!res.ok) {
+        showToast(json.error || 'Could not check status.', 'error');
+        return;
+      }
+      appState.orgAppLookupResults = json.applications || [];
+      notify();
+    } catch (err) {
+      showToast(err.message, 'error');
+    }
+  });
+
   document.getElementById('org-register-form')?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const errBox = document.getElementById('reg-error-box');
@@ -174,6 +232,8 @@ export function bindRegistrationEvents() {
       }
       if (json.state) appState.data = json.state;
       appState.lastOrgApplication = json.application;
+      appState.orgAppLookupQuery = json.application?.id || '';
+      appState.orgAppLookupResults = json.application ? [json.application] : null;
       showToast('Organization application submitted!');
       notify();
     } catch (err) {

@@ -17,6 +17,8 @@ export const appState = {
   memberSearch: '',
   memberDeptFilter: 'All',
   memberStatusFilter: 'All',
+  orgAppLookupQuery: '',
+  orgAppLookupResults: null,
   partnerSearch: '',
   partnerStageFilter: 'All',
   partnerProjectFilter: 'All',

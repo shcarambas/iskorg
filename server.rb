@@ -325,6 +325,38 @@ server.mount_proc '/api/password-reset/confirm' do |req, res|
 end
 
 server.mount_proc '/api/org-applications' do |req, res|
+  if req.request_method == 'GET'
+    qp = WEBrick::HTTPUtils.parse_query(req.query_string.to_s)
+    q = qp['q'].to_s.strip.downcase
+    DB_MUTEX.synchronize do
+      db = load_db
+      apps = (db['orgApplications'] || []).select do |a|
+        q.empty? ||
+          a['id'].to_s.downcase == q ||
+          a['presidentEmail'].to_s.downcase == q ||
+          a['orgName'].to_s.downcase.include?(q) ||
+          a['shortName'].to_s.downcase == q
+      end.map do |a|
+        {
+          'id' => a['id'],
+          'orgName' => a['orgName'],
+          'shortName' => a['shortName'],
+          'campus' => a['campus'],
+          'academicYear' => a['academicYear'],
+          'category' => a['category'],
+          'presidentName' => a['presidentName'],
+          'presidentEmail' => a['presidentEmail'],
+          'status' => a['status'],
+          'submittedAt' => a['submittedAt'],
+          'resolvedBy' => a['resolvedBy'],
+          'resolvedAt' => a['resolvedAt']
+        }
+      end
+      json_response(res, 200, { ok: true, applications: apps })
+    end
+    next
+  end
+
   if req.request_method != 'POST'
     json_response(res, 405, { error: 'Method not allowed' })
     next

@@ -1,0 +1,2641 @@
+{
+  "organization": {
+    "name": "Association of Business Administration Majors (ABAM)",
+    "shortName": "UP Diliman",
+    "academicYear": "AY 2026–2027",
+    "semester": "1st Semester",
+    "ssoDomain": "up.edu.ph",
+    "overallBudget": 300000
+  },
+  "departments": [
+    {
+      "id": "hr",
+      "name": "Human Resources",
+      "shortName": "HR",
+      "accent": "#7f1d1d",
+      "accentSoft": "#faf5f5",
+      "accentBorder": "#e7cbcb",
+      "accentText": "#7f1d1d",
+      "tagline": "Member onboarding, attendance, & officer turnover briefs",
+      "allocatedBudget": 18000
+    },
+    {
+      "id": "finance",
+      "name": "Finance",
+      "shortName": "Finance",
+      "accent": "#881337",
+      "accentSoft": "#fff1f2",
+      "accentBorder": "#fecdd3",
+      "accentText": "#881337",
+      "tagline": "Org treasury, liquidation logs & reimbursement approvals",
+      "allocatedBudget": 60000
+    },
+    {
+      "id": "operations",
+      "name": "Operations",
+      "shortName": "Operations",
+      "accent": "#991b1b",
+      "accentSoft": "#fef2f2",
+      "accentBorder": "#fca5a5",
+      "accentText": "#7f1d1d",
+      "tagline": "Venue bookings, supplier checklists & event run-of-show",
+      "allocatedBudget": 120000
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing",
+      "shortName": "Marketing",
+      "accent": "#b91c1c",
+      "accentSoft": "#fef2f2",
+      "accentBorder": "#fecaca",
+      "accentText": "#991b1b",
+      "tagline": "Sponsorship CRM, partner pipelines & campaign promotions",
+      "allocatedBudget": 45000
+    },
+    {
+      "id": "creatives",
+      "name": "Creatives",
+      "shortName": "Creatives",
+      "accent": "#be123c",
+      "accentSoft": "#fff1f2",
+      "accentBorder": "#fda4af",
+      "accentText": "#9f1239",
+      "tagline": "Pubmat queues, brand systems & visual asset kits",
+      "allocatedBudget": 35000
+    }
+  ],
+  "members": [
+    {
+      "id": "u-maya",
+      "name": "Olivia Rodrigo",
+      "email": "olivia.rodrigo@up.edu.ph",
+      "avatarInitials": "OR",
+      "role": "president",
+      "roleTitle": "President",
+      "departmentId": null,
+      "batch": "Batch 2027 · BS Business Administration",
+      "joinedYear": "AY 2024–2025",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "darkMode": false,
+      "customBgColor": "#fff1f2",
+      "avatarUrl": "data:image/jpeg;base64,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",
+      "nickname": null,
+      "presenceStatus": "active",
+      "customStatus": "Reviewing UP Fair 2026 run-of-show"
+    },
+    {
+      "id": "u-liam",
+      "name": "Zara Larsson",
+      "email": "zara.larsson@up.edu.ph",
+      "avatarInitials": "ZL",
+      "role": "dept_president",
+      "roleTitle": "Assistant Vice President for Marketing",
+      "departmentId": "marketing",
+      "batch": "Batch 2027 · BS Business Administration",
+      "joinedYear": "AY 2024–2025",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "active",
+      "customStatus": "Pitching sponsors for 2026 Career Fair"
+    },
+    {
+      "id": "u-chloe",
+      "name": "Samantha Carambas",
+      "email": "samantha.carambas@up.edu.ph",
+      "avatarInitials": "SC",
+      "role": "member",
+      "roleTitle": "Marketing & Partnerships Associate",
+      "departmentId": "marketing",
+      "batch": "Batch 2028 · BS Business Administration",
+      "joinedYear": "AY 2025–2026",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "darkMode": false,
+      "customBgColor": "#f0fdf4",
+      "presenceStatus": "busy",
+      "customStatus": "In Marketing outreach calls"
+    },
+    {
+      "id": "u-marcus",
+      "name": "Sabrina Carpenter",
+      "email": "sabrina.carpenter@up.edu.ph",
+      "avatarInitials": "SC",
+      "role": "dept_president",
+      "roleTitle": "Assistant Vice President for Finance",
+      "departmentId": "finance",
+      "batch": "Batch 2027 · BS Business Administration",
+      "joinedYear": "AY 2024–2025",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "active",
+      "customStatus": "Auditing overall org budget"
+    },
+    {
+      "id": "u-sofia",
+      "name": "Elise Logan",
+      "email": "elise.logan@up.edu.ph",
+      "avatarInitials": "EL",
+      "role": "member",
+      "roleTitle": "Finance Audit Officer",
+      "departmentId": "finance",
+      "batch": "Batch 2028 · BS Business Administration",
+      "joinedYear": "AY 2025–2026",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "away",
+      "customStatus": "In BA 115 class until 4 PM"
+    },
+    {
+      "id": "u-aria",
+      "name": "Adela Jergova",
+      "email": "adela.jergova@up.edu.ph",
+      "avatarInitials": "AJ",
+      "role": "dept_president",
+      "roleTitle": "Assistant Vice President for Communications",
+      "departmentId": "creatives",
+      "batch": "Batch 2027 · BS Business Administration",
+      "joinedYear": "AY 2024–2025",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "active",
+      "customStatus": "Finalizing BACBACAN 2026 pubmats"
+    },
+    {
+      "id": "u-ethan",
+      "name": "Juaima Verdejo",
+      "email": "juaima.verdejo@up.edu.ph",
+      "avatarInitials": "JV",
+      "role": "member",
+      "roleTitle": "Operations Member",
+      "departmentId": "operations",
+      "batch": "Batch 2029 · BS Business Administration",
+      "joinedYear": "AY 2026–2027",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "active",
+      "customStatus": "Checking venue bookings"
+    },
+    {
+      "id": "u-noah",
+      "name": "Olivia Dean",
+      "email": "olivia.dean@up.edu.ph",
+      "avatarInitials": "OD",
+      "role": "dept_president",
+      "roleTitle": "Assistant Vice President for Operations",
+      "departmentId": "operations",
+      "batch": "Batch 2027 · BS Business Administration",
+      "joinedYear": "AY 2024–2025",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "busy",
+      "customStatus": "Sunken Garden site inspection"
+    },
+    {
+      "id": "u-dana",
+      "name": "Rhyxczy Inocencio",
+      "email": "rhyxczy.inocencio@up.edu.ph",
+      "avatarInitials": "RI",
+      "role": "member",
+      "roleTitle": "Operations Coordinator",
+      "departmentId": "operations",
+      "batch": "Batch 2028 · BS Business Administration",
+      "joinedYear": "AY 2025–2026",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "active",
+      "customStatus": "Coordinating Fun Run route permits"
+    },
+    {
+      "id": "u-enzo",
+      "name": "Niki Zefanya",
+      "email": "niki.zefanya@up.edu.ph",
+      "avatarInitials": "NZ",
+      "role": "dept_president",
+      "roleTitle": "Assistant Vice President for Human Resources",
+      "departmentId": "hr",
+      "batch": "Batch 2027 · BS Business Administration",
+      "joinedYear": "AY 2024–2025",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "active",
+      "customStatus": "Screening applicant masterlist"
+    },
+    {
+      "id": "u-miah",
+      "name": "Miah Aguirre",
+      "email": "miah.aguirre@up.edu.ph",
+      "avatarInitials": "MA",
+      "role": "member",
+      "roleTitle": "Human Resources Member",
+      "departmentId": "hr",
+      "batch": "Batch 2028 · BS Business Administration",
+      "joinedYear": "AY 2025–2026",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "away",
+      "customStatus": "Preparing HR interview rubrics"
+    },
+    {
+      "id": "u-gabriel",
+      "name": "Taylor Swift",
+      "email": "taylor.swift@up.edu.ph",
+      "avatarInitials": "TS",
+      "role": "member",
+      "roleTitle": "Former VP for Marketing (Alumni)",
+      "departmentId": "marketing",
+      "batch": "Batch 2026 · BS Business Administration",
+      "joinedYear": "AY 2023–2024",
+      "isOffboarded": true,
+      "offboardedAt": "2026-06-15",
+      "presenceStatus": "offline"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-summit",
+      "title": "UP Fair 2026",
+      "subtitle": "Annual Music, Advocacy & Campus Festival",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-19",
+      "venue": "UP Diliman Sunken Garden",
+      "departmentId": "operations",
+      "leadId": "u-maya",
+      "status": "Active",
+      "allocatedBudget": 145000,
+      "actualExpenses": 52000
+    },
+    {
+      "id": "ev-fintech",
+      "title": "2026 Career Fair",
+      "subtitle": "Partner Recruitment, Resume Review & Portfolio Clinic",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "venue": "UP Diliman VSB Atrium",
+      "departmentId": "marketing",
+      "leadId": "u-liam",
+      "status": "Planning",
+      "allocatedBudget": 40000,
+      "actualExpenses": 6000
+    },
+    {
+      "id": "ev-hackathon",
+      "title": "Matcha & Ube Fest 2026",
+      "subtitle": "Artisanal Beverage, Food & Merch Pop-Up Fair",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "venue": "UP Diliman Palma Hall Steps",
+      "departmentId": "operations",
+      "leadId": "u-noah",
+      "status": "Active",
+      "allocatedBudget": 75000,
+      "actualExpenses": 31500
+    },
+    {
+      "id": "ev-ga",
+      "title": "IskoStride 2026: Academic Oval Fun Run",
+      "subtitle": "5K & 10K Community Charity Fun Run",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
+      "venue": "UP Diliman Academic Oval",
+      "departmentId": "operations",
+      "leadId": "u-dana",
+      "status": "Planning",
+      "allocatedBudget": 35000,
+      "actualExpenses": 4200
+    },
+    {
+      "id": "ev-bacbacan",
+      "title": "BACBACAN 2026",
+      "subtitle": "Annual Inter-Departmental & Org Sports Fest",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "venue": "UP Diliman CHK Gym & Track Oval",
+      "departmentId": "hr",
+      "leadId": "u-enzo",
+      "status": "Planning",
+      "allocatedBudget": 45000,
+      "actualExpenses": 3500
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t-1",
+      "title": "Finalize MetroPay Platinum MOA countersignature",
+      "eventId": "ev-summit",
+      "departmentId": "marketing",
+      "assigneeId": "u-chloe",
+      "assignedById": "u-liam",
+      "dueDate": "2026-12-03",
+      "status": "In-Progress",
+      "priority": "High",
+      "stagnantDays": 4,
+      "nudgeCount": 1,
+      "lastNudgedAt": "2026-11-30T14:20:00Z",
+      "notes": "Legal reviewed Section 4 indemnity clause; waiting on partner CFO signature."
+    },
+    {
+      "id": "t-2",
+      "title": "Submit UP Fair 2026 catering deposit OR & voucher",
+      "eventId": "ev-summit",
+      "departmentId": "finance",
+      "assigneeId": "u-sofia",
+      "assignedById": "u-marcus",
+      "dueDate": "2026-11-29",
+      "status": "Overdue",
+      "priority": "Urgent",
+      "stagnantDays": 6,
+      "nudgeCount": 2,
+      "lastNudgedAt": "2026-12-01T09:15:00Z",
+      "notes": "Supplier requires official receipt verification before releasing 50% balance."
+    },
+    {
+      "id": "t-3",
+      "title": "Design Keynote Speaker Countdown Pubmat Series (5 slides)",
+      "eventId": "ev-summit",
+      "departmentId": "creatives",
+      "assigneeId": "u-ethan",
+      "assignedById": "u-aria",
+      "dueDate": "2026-12-04",
+      "status": "In-Progress",
+      "priority": "High",
+      "stagnantDays": 3,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Speaker headshots uploaded to Creatives Brand Kit v2.4."
+    },
+    {
+      "id": "t-4",
+      "title": "Confirm Malcolm Theater AV & Wireless Mic Check with UP Diliman IT",
+      "eventId": "ev-summit",
+      "departmentId": "operations",
+      "assigneeId": "u-dana",
+      "assignedById": "u-noah",
+      "dueDate": "2026-12-05",
+      "status": "In-Progress",
+      "priority": "Medium",
+      "stagnantDays": 5,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Need 4 lapel mics and HDMI switcher backup."
+    },
+    {
+      "id": "t-5",
+      "title": "Compile Matcha & Ube Fest 2026 Mentor Briefing Deck & HR Attendance Rubric",
+      "eventId": "ev-hackathon",
+      "departmentId": "hr",
+      "assigneeId": "u-enzo",
+      "assignedById": "u-maya",
+      "dueDate": "2026-12-06",
+      "status": "Completed",
+      "priority": "Medium",
+      "stagnantDays": 0,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Approved by President and shared with 8 judges."
+    },
+    {
+      "id": "t-6",
+      "title": "Send Follow-Up Pitch Deck to Horizon Telecom",
+      "eventId": "ev-fintech",
+      "departmentId": "marketing",
+      "assigneeId": "u-chloe",
+      "assignedById": "u-liam",
+      "dueDate": "2026-12-02",
+      "status": "Overdue",
+      "priority": "High",
+      "stagnantDays": 5,
+      "nudgeCount": 1,
+      "lastNudgedAt": "2026-11-29T16:00:00Z",
+      "notes": "Include updated UP Diliman student reach analytics from AY 2025–2026."
+    },
+    {
+      "id": "t-7",
+      "title": "Audit Matcha & Ube Fest 2026 Food & Swag Liquidation Receipts",
+      "eventId": "ev-hackathon",
+      "departmentId": "finance",
+      "assigneeId": "u-sofia",
+      "assignedById": "u-marcus",
+      "dueDate": "2026-12-15",
+      "status": "In-Progress",
+      "priority": "Medium",
+      "stagnantDays": 1,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "3 receipts pending BIR TIN verification."
+    },
+    {
+      "id": "t-8",
+      "title": "Publish Matcha & Ube Fest 2026 Registration Closing Reel",
+      "eventId": "ev-hackathon",
+      "departmentId": "creatives",
+      "assigneeId": "u-ethan",
+      "assignedById": "u-aria",
+      "dueDate": "2026-12-08",
+      "status": "Completed",
+      "priority": "Low",
+      "stagnantDays": 0,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Posted on IG & TikTok; 4.2k organic views."
+    },
+    {
+      "id": "t-9",
+      "title": "Lock Melchor Hall Overnight Security Clearance",
+      "eventId": "ev-hackathon",
+      "departmentId": "operations",
+      "assigneeId": "u-dana",
+      "assignedById": "u-noah",
+      "dueDate": "2026-12-09",
+      "status": "Completed",
+      "priority": "High",
+      "stagnantDays": 0,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "UP Diliman OSA permit #2026-881 signed."
+    },
+    {
+      "id": "t-10",
+      "title": "Prepare VSB Atrium Booth Floorplan & Power Drops",
+      "eventId": "ev-fintech",
+      "departmentId": "operations",
+      "assigneeId": "u-dana",
+      "assignedById": "u-noah",
+      "dueDate": "2026-12-16",
+      "status": "In-Progress",
+      "priority": "Medium",
+      "stagnantDays": 2,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Waiting on final booth count from Marketing."
+    },
+    {
+      "id": "t-11",
+      "title": "Archive AY 2025–2026 TechBiz MOA & Post-Event Report",
+      "eventId": "ev-summit",
+      "departmentId": "marketing",
+      "assigneeId": "u-gabriel",
+      "assignedById": "u-maya",
+      "dueDate": "2026-05-20",
+      "status": "Completed",
+      "priority": "Medium",
+      "stagnantDays": 0,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Completed prior to Batch 2026 graduation turnover."
+    },
+    {
+      "id": "t-12",
+      "title": "Prepare IskoStride 2026 Attendance & Turnover Packet",
+      "eventId": "ev-ga",
+      "departmentId": "hr",
+      "assigneeId": "u-enzo",
+      "assignedById": "u-maya",
+      "dueDate": "2026-12-20",
+      "status": "In-Progress",
+      "priority": "Medium",
+      "stagnantDays": 2,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Collecting department handover links from all 5 VPs."
+    }
+  ],
+  "partners": [
+    {
+      "id": "p-metropay",
+      "name": "MetroPay FinTech",
+      "industry": "Digital Payments & Banking",
+      "tier": "Platinum",
+      "pipelineStage": "MOA Signing",
+      "currentAmount": 60000,
+      "ownerId": "u-liam",
+      "contactName": "Elena Mercado (Head of Campus Talent)",
+      "contactEmail": "elena.mercado@metropay.example.com",
+      "nextFollowUp": "2026-12-03",
+      "projectIds": [
+        "ev-summit",
+        "ev-fintech"
+      ],
+      "customProject": "",
+      "confidentialMoa": true,
+      "summary": "3-year recurring flagship sponsor for UP Fair 2026 and 2026 Career Fair at UP Diliman.",
+      "history": [
+        {
+          "id": "ph-1",
+          "academicYear": "AY 2026–2027",
+          "date": "2026-11-28",
+          "pocId": "u-chloe",
+          "pocName": "Samantha Carambas",
+          "tier": "Platinum",
+          "amount": 60000,
+          "status": "MOA Signing",
+          "note": "Finalized 2 keynote slots + main booth. MOA sent for CFO countersignature.",
+          "attachment": "MetroPay_Platinum_MOA_AY2627_v2.pdf"
+        },
+        {
+          "id": "ph-2",
+          "academicYear": "AY 2025–2026",
+          "date": "2026-02-14",
+          "pocId": "u-gabriel",
+          "pocName": "Taylor Swift (Alumni)",
+          "tier": "Gold",
+          "amount": 40000,
+          "status": "Fulfilled & Closed",
+          "note": "Delivered 180 resume books and 1 workshop. Requested early Q4 outreach for next AY.",
+          "attachment": "MetroPay_PostEvent_Impact_2026.pdf"
+        },
+        {
+          "id": "ph-3",
+          "academicYear": "AY 2024–2025",
+          "date": "2025-01-19",
+          "pocId": "u-gabriel",
+          "pocName": "Taylor Swift (Alumni)",
+          "tier": "Silver",
+          "amount": 25000,
+          "status": "Fulfilled & Closed",
+          "note": "First-time sponsor. High satisfaction with Matcha & Ube Fest 2026 judging experience.",
+          "attachment": "MetroPay_MOA_AY2425_Signed.pdf"
+        }
+      ]
+    },
+    {
+      "id": "p-nexus",
+      "name": "Nexus Cloud Systems",
+      "industry": "Cloud Infrastructure & AI",
+      "tier": "Gold",
+      "pipelineStage": "Confirmed",
+      "currentAmount": 45000,
+      "ownerId": "u-liam",
+      "contactName": "David Park (Developer Relations)",
+      "contactEmail": "dpark@nexuscloud.example.com",
+      "nextFollowUp": "2026-12-08",
+      "projectIds": [
+        "ev-hackathon"
+      ],
+      "customProject": "",
+      "confidentialMoa": true,
+      "summary": "Providing cash grant plus ₱150k equivalent in student cloud credits for Matcha & Ube Fest 2026.",
+      "history": [
+        {
+          "id": "ph-4",
+          "academicYear": "AY 2026–2027",
+          "date": "2026-11-22",
+          "pocId": "u-liam",
+          "pocName": "Zara Larsson",
+          "tier": "Gold",
+          "amount": 45000,
+          "status": "Confirmed",
+          "note": "Signed MOA received. Finance issued invoice #INV-2026-09.",
+          "attachment": "NexusCloud_MOA_Signed_2026.pdf"
+        },
+        {
+          "id": "ph-5",
+          "academicYear": "AY 2025–2026",
+          "date": "2025-11-10",
+          "pocId": "u-gabriel",
+          "pocName": "Taylor Swift (Alumni)",
+          "tier": "Gold",
+          "amount": 35000,
+          "status": "Fulfilled & Closed",
+          "note": "Sponsored Matcha & Ube Fest 2026 API prize track; hired 3 UP Diliman interns.",
+          "attachment": "NexusCloud_Turnover_Brief_2025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "p-horizon",
+      "name": "Horizon Telecom",
+      "industry": "Telecommunications",
+      "tier": "Gold",
+      "pipelineStage": "Proposal Sent",
+      "currentAmount": 35000,
+      "ownerId": "u-chloe",
+      "contactName": "Clarisse Yu (CSR & Campus Lead)",
+      "contactEmail": "clarisse.yu@horizontel.example.com",
+      "nextFollowUp": "2026-12-02",
+      "projectIds": [
+        "ev-fintech",
+        "ev-summit"
+      ],
+      "customProject": "",
+      "confidentialMoa": true,
+      "summary": "Warm lead for 2026 Career Fair and Summit connectivity partner.",
+      "history": [
+        {
+          "id": "ph-6",
+          "academicYear": "AY 2026–2027",
+          "date": "2026-11-19",
+          "pocId": "u-chloe",
+          "pocName": "Samantha Carambas",
+          "tier": "Gold",
+          "amount": 35000,
+          "status": "Proposal Sent",
+          "note": "Sent Tier-Gold deck. Follow-up call pending audience demographics.",
+          "attachment": "Horizon_PitchDeck_v1.pdf"
+        },
+        {
+          "id": "ph-7",
+          "academicYear": "AY 2024–2025",
+          "date": "2024-10-12",
+          "pocId": "u-gabriel",
+          "pocName": "Taylor Swift (Alumni)",
+          "tier": "In-Kind",
+          "amount": 15000,
+          "status": "Lapsed",
+          "note": "Provided fiber backup for Matcha & Ube Fest 2026; did not renew in 2025 due to budget freeze.",
+          "attachment": "Horizon_InKind_Notes_2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "p-apex",
+      "name": "Apex Ventures PH",
+      "industry": "Venture Capital",
+      "tier": "Silver",
+      "pipelineStage": "Negotiating",
+      "currentAmount": 25000,
+      "ownerId": "u-liam",
+      "contactName": "Rafael Ong (Principal)",
+      "contactEmail": "rafael@apexventures.example.com",
+      "nextFollowUp": "2026-12-05",
+      "projectIds": [
+        "ev-hackathon",
+        "ev-summit"
+      ],
+      "customProject": "",
+      "confidentialMoa": true,
+      "summary": "Interested in judging Matcha & Ube Fest 2026 finale and hosting founder fireside chat.",
+      "history": [
+        {
+          "id": "ph-8",
+          "academicYear": "AY 2026–2027",
+          "date": "2026-11-26",
+          "pocId": "u-liam",
+          "pocName": "Zara Larsson",
+          "tier": "Silver",
+          "amount": 25000,
+          "status": "Negotiating",
+          "note": "Requested exclusivity in VC category for Summit.",
+          "attachment": "Apex_Draft_Terms.pdf"
+        }
+      ]
+    },
+    {
+      "id": "p-veloce",
+      "name": "Veloce Design Studio",
+      "industry": "Product Design Agency",
+      "tier": "Community",
+      "pipelineStage": "Confirmed",
+      "currentAmount": 12000,
+      "ownerId": "u-aria",
+      "contactName": "Mikaela Tan (Design Partner)",
+      "contactEmail": "mika@veloce.example.com",
+      "nextFollowUp": "2026-12-10",
+      "projectIds": [
+
+      ],
+      "customProject": "UI/UX Portfolio Review & Workshop",
+      "confidentialMoa": false,
+      "summary": "Co-hosting UI/UX portfolio review and donating Figma workshop swag.",
+      "history": [
+        {
+          "id": "ph-9",
+          "academicYear": "AY 2026–2027",
+          "date": "2026-11-25",
+          "pocId": "u-aria",
+          "pocName": "Adela Jergova",
+          "tier": "Community",
+          "amount": 12000,
+          "status": "Confirmed",
+          "note": "Co-branding guidelines approved by Creatives.",
+          "attachment": "Veloce_Community_Agreement.pdf"
+        }
+      ]
+    }
+  ],
+  "libraryFolders": [
+    {
+      "id": "lib-marketing",
+      "departmentId": "marketing",
+      "name": "Marketing & Sponsorship Vault",
+      "description": "MOA templates, tiered sponsorship decks, and partner handover briefs.",
+      "restrictedToDept": true
+    },
+    {
+      "id": "lib-finance",
+      "departmentId": "finance",
+      "name": "Finance & Liquidation Archive",
+      "description": "Official receipts, tax forms, reimbursement templates, and audit ledgers.",
+      "restrictedToDept": true
+    },
+    {
+      "id": "lib-creatives",
+      "departmentId": "creatives",
+      "name": "Creatives Brand & Pubmat Hub",
+      "description": "Brand guidelines, Figma master links, font packs, and past pubmat archives.",
+      "restrictedToDept": true
+    },
+    {
+      "id": "lib-operations",
+      "departmentId": "operations",
+      "name": "Operations & Supplier Playbooks",
+      "description": "UP Diliman OSA permit templates, floorplans, supplier contacts, and run-of-show sheets.",
+      "restrictedToDept": true
+    },
+    {
+      "id": "lib-hr",
+      "departmentId": "hr",
+      "name": "Human Resources & Officer Turnover",
+      "description": "Annual HR turnover, recruitment masterlists, interview rubrics, onboarding kits, and officer transition manuals.",
+      "restrictedToDept": true
+    }
+  ],
+  "libraryFiles": [
+    {
+      "id": "f-1",
+      "folderId": "lib-marketing",
+      "departmentId": "marketing",
+      "title": "UP Diliman Standard Sponsorship MOA Template",
+      "fileType": "DOCX / PDF",
+      "category": "MOA Template",
+      "approved": true,
+      "approvedBy": "Zara Larsson",
+      "confidential": true,
+      "currentVersion": "v2.3",
+      "handoverNote": "Updated Clause 7 (Data Privacy) per UP Diliman Legal Office feedback in Oct 2026. Always send PDF copy first before editable DOCX.",
+      "versions": [
+        {
+          "version": "v2.3",
+          "date": "2026-10-18",
+          "author": "Zara Larsson",
+          "note": "Added Data Privacy Act rider & 30-day payment terms."
+        },
+        {
+          "version": "v2.0",
+          "date": "2026-06-05",
+          "author": "Taylor Swift (Alumni)",
+          "note": "AY 2026 turnover revision; standardized Platinum/Gold deliverables."
+        },
+        {
+          "version": "v1.0",
+          "date": "2025-08-12",
+          "author": "Taylor Swift (Alumni)",
+          "note": "Initial legal-vetted MOA template."
+        }
+      ]
+    },
+    {
+      "id": "f-2",
+      "folderId": "lib-marketing",
+      "departmentId": "marketing",
+      "title": "AY 2026–2027 Flagship Sponsorship Primer",
+      "fileType": "PDF",
+      "category": "Pitch Deck",
+      "approved": true,
+      "approvedBy": "Olivia Rodrigo",
+      "confidential": false,
+      "currentVersion": "v3.1",
+      "handoverNote": "Includes verified AY 2025–2026 foot traffic metrics (2,400+ UP Diliman attendees across 4 events).",
+      "versions": [
+        {
+          "version": "v3.1",
+          "date": "2026-11-04",
+          "author": "Samantha Carambas",
+          "note": "Updated UP Fair 2026 speaker preview slide."
+        },
+        {
+          "version": "v3.0",
+          "date": "2026-09-01",
+          "author": "Zara Larsson",
+          "note": "Full rebrand with Creatives v2.4 palette."
+        }
+      ]
+    },
+    {
+      "id": "f-3",
+      "folderId": "lib-finance",
+      "departmentId": "finance",
+      "title": "Master Org Ledger & Budget Allocation Sheet",
+      "fileType": "XLSX",
+      "category": "Treasury Ledger",
+      "approved": true,
+      "approvedBy": "Sabrina Carpenter",
+      "confidential": true,
+      "currentVersion": "v4.2",
+      "handoverNote": "Do not overwrite formula rows 14–42. Reconcile with UP Diliman OSA bank statement every 15th and 30th.",
+      "versions": [
+        {
+          "version": "v4.2",
+          "date": "2026-11-30",
+          "author": "Sabrina Carpenter",
+          "note": "Reconciled Nexus Cloud tranche 1 deposit."
+        },
+        {
+          "version": "v4.0",
+          "date": "2026-07-02",
+          "author": "Bianca Ocampo (Alumni)",
+          "note": "Carry-over balance ₱84,200 verified by outgoing auditor."
+        }
+      ]
+    },
+    {
+      "id": "f-4",
+      "folderId": "lib-finance",
+      "departmentId": "finance",
+      "title": "Student Reimbursement & Petty Cash Claim Form",
+      "fileType": "PDF",
+      "category": "Finance Form",
+      "approved": false,
+      "approvedBy": null,
+      "confidential": true,
+      "currentVersion": "v1.4-draft",
+      "handoverNote": "Pending VP Finance approval to enforce GCash/bank QR receipt uploads.",
+      "versions": [
+        {
+          "version": "v1.4-draft",
+          "date": "2026-11-27",
+          "author": "Elise Logan",
+          "note": "Added mandatory TIN & OR photo checklist."
+        }
+      ]
+    },
+    {
+      "id": "f-5",
+      "folderId": "lib-creatives",
+      "departmentId": "creatives",
+      "title": "UP Diliman Org Visual Identity & Brand Kit 2026",
+      "fileType": "FIG / PDF",
+      "category": "Brand Assets",
+      "approved": true,
+      "approvedBy": "Adela Jergova",
+      "confidential": false,
+      "currentVersion": "v2.4",
+      "handoverNote": "Use Inter + Space Grotesk for decks; keep UP Maroon & White brand ratios intact. Sponsor logos sit on white pill containers.",
+      "versions": [
+        {
+          "version": "v2.4",
+          "date": "2026-10-09",
+          "author": "Adela Jergova",
+          "note": "Added UP Fair 2026 maroon/white social templates."
+        },
+        {
+          "version": "v2.0",
+          "date": "2026-08-18",
+          "author": "Adela Jergova",
+          "note": "Refreshed palette and component grid."
+        }
+      ]
+    },
+    {
+      "id": "f-6",
+      "folderId": "lib-creatives",
+      "departmentId": "creatives",
+      "title": "UP Fair 2026 Speaker Reveal Pubmat Pack",
+      "fileType": "ZIP / PNG",
+      "category": "Pubmats",
+      "approved": false,
+      "approvedBy": null,
+      "confidential": false,
+      "currentVersion": "v1.2-draft",
+      "handoverNote": "Awaiting Creative Director sign-off on Sponsor footer lockup.",
+      "versions": [
+        {
+          "version": "v1.2-draft",
+          "date": "2026-11-29",
+          "author": "Juaima Verdejo",
+          "note": "Adjusted contrast on speaker quote cards."
+        }
+      ]
+    },
+    {
+      "id": "f-7",
+      "folderId": "lib-operations",
+      "departmentId": "operations",
+      "title": "Vetted UP Diliman Suppliers & Catering Directory",
+      "fileType": "CSV / PDF",
+      "category": "Supplier List",
+      "approved": true,
+      "approvedBy": "Olivia Dean",
+      "confidential": false,
+      "currentVersion": "v3.0",
+      "handoverNote": "Area 2 & Katipunan partner caterers give 10% UP student org discount if booked 14 days prior. Avoid AV vendor #4 due to late setup in AY25.",
+      "versions": [
+        {
+          "version": "v3.0",
+          "date": "2026-11-11",
+          "author": "Olivia Dean",
+          "note": "Added Melchor Hall overnight access contacts."
+        },
+        {
+          "version": "v2.2",
+          "date": "2026-03-19",
+          "author": "Rhyxczy Inocencio",
+          "note": "Updated sound system rental rates."
+        }
+      ]
+    },
+    {
+      "id": "f-8",
+      "folderId": "lib-hr",
+      "departmentId": "hr",
+      "title": "AY 2025–2026 Annual HR Turnover & Post-Event Compendium",
+      "fileType": "PDF",
+      "category": "Turnover Report",
+      "approved": true,
+      "approvedBy": "Niki Zefanya",
+      "confidential": true,
+      "currentVersion": "v1.0",
+      "handoverNote": "Essential reading for all incoming UP Diliman officers: documents lessons learned, sponsor pitfalls, and OSA permit lead times.",
+      "versions": [
+        {
+          "version": "v1.0",
+          "date": "2026-06-20",
+          "author": "Niki Zefanya",
+          "note": "Compiled final handover reports from all 5 departments."
+        }
+      ]
+    },
+    {
+      "id": "f-9",
+      "folderId": "lib-hr",
+      "departmentId": "hr",
+      "title": "AY 2026–2027 Applicant Masterlist & Screening Tracker",
+      "fileType": "XLSX / PDF",
+      "category": "Recruitment Tracker",
+      "approved": true,
+      "approvedBy": "Niki Zefanya",
+      "confidential": true,
+      "currentVersion": "v1.4",
+      "handoverNote": "Contains applicant contact details, department preferences, and screening scores. Strictly restricted to HR and President.",
+      "versions": [
+        {
+          "version": "v1.4",
+          "date": "2026-11-28",
+          "author": "Niki Zefanya",
+          "note": "Updated Batch 2 applicant interview slots and status."
+        }
+      ]
+    },
+    {
+      "id": "f-10",
+      "folderId": "lib-hr",
+      "departmentId": "hr",
+      "title": "Interview Rubrics & Deliberation Notes",
+      "fileType": "DOCX / PDF",
+      "category": "Interview Evaluation",
+      "approved": true,
+      "approvedBy": "Niki Zefanya",
+      "confidential": true,
+      "currentVersion": "v2.0",
+      "handoverNote": "Standardized interview scoring guide and panelist deliberation notes. Do not share outside HR.",
+      "versions": [
+        {
+          "version": "v2.0",
+          "date": "2026-11-15",
+          "author": "Niki Zefanya",
+          "note": "Refreshed culture-fit and committee placement rubric."
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-1",
+      "date": "2026-11-28",
+      "departmentId": "operations",
+      "eventId": "ev-summit",
+      "description": "Malcolm Theater Lighting & LED Wall Deposit (50%)",
+      "category": "AV & Staging",
+      "amount": 48000,
+      "status": "Liquidated",
+      "submittedById": "u-noah",
+      "receiptRef": "OR-99214"
+    },
+    {
+      "id": "exp-2",
+      "date": "2026-11-26",
+      "departmentId": "operations",
+      "eventId": "ev-summit",
+      "description": "VIP & Speaker Catering Downpayment",
+      "category": "Food & Hospitality",
+      "amount": 36500,
+      "status": "Pending Liquidation",
+      "submittedById": "u-dana",
+      "receiptRef": "INV-4410"
+    },
+    {
+      "id": "exp-3",
+      "date": "2026-11-24",
+      "departmentId": "creatives",
+      "eventId": "ev-summit",
+      "description": "Lanyards, ID Badges & Stage Backdrop Printing",
+      "category": "Print & Merch",
+      "amount": 24000,
+      "status": "Pending Reimbursement",
+      "submittedById": "u-aria",
+      "receiptRef": "OR-77120"
+    },
+    {
+      "id": "exp-4",
+      "date": "2026-11-20",
+      "departmentId": "operations",
+      "eventId": "ev-hackathon",
+      "description": "Matcha & Ube Fest 2026 Midnight Meals & Coffee Bar (30 Teams)",
+      "category": "Food & Hospitality",
+      "amount": 31200,
+      "status": "Liquidated",
+      "submittedById": "u-dana",
+      "receiptRef": "OR-66201"
+    },
+    {
+      "id": "exp-5",
+      "date": "2026-11-18",
+      "departmentId": "finance",
+      "eventId": "ev-hackathon",
+      "description": "Matcha & Ube Fest 2026 Cash Prize Escrow Allocation",
+      "category": "Prizes & Grants",
+      "amount": 20000,
+      "status": "Liquidated",
+      "submittedById": "u-marcus",
+      "receiptRef": "ESC-2026-11"
+    },
+    {
+      "id": "exp-6",
+      "date": "2026-11-29",
+      "departmentId": "marketing",
+      "eventId": "ev-fintech",
+      "description": "Sponsor Token Plaques & Courier Dispatch",
+      "category": "Partner Relations",
+      "amount": 14500,
+      "status": "Pending Reimbursement",
+      "submittedById": "u-chloe",
+      "receiptRef": "OR-55091"
+    },
+    {
+      "id": "exp-7",
+      "date": "2026-11-25",
+      "departmentId": "hr",
+      "eventId": "ev-ga",
+      "description": "Turnover Binder Printing & HR Archive Storage",
+      "category": "Human Resources",
+      "amount": 4200,
+      "status": "Liquidated",
+      "submittedById": "u-enzo",
+      "receiptRef": "OR-31008"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n-693bfad9",
+      "recipientId": "u-noah",
+      "type": "system",
+      "title": "Department Assignment Updated",
+      "message": "Olivia Rodrigo assigned you to Creatives (VP for Operations).",
+      "createdAt": "2026-12-02T08:42:09Z",
+      "read": false
+    },
+    {
+      "id": "n-897f1e30",
+      "recipientId": "u-dana",
+      "type": "system",
+      "title": "Access Request Approved",
+      "message": "Sabrina Carpenter approved your request for \"Master Org Ledger & Budget Allocation Sheet\".",
+      "createdAt": "2026-12-02T08:40:15Z",
+      "read": false
+    },
+    {
+      "id": "n-1",
+      "recipientId": "u-sofia",
+      "type": "nudge",
+      "title": "Follow-Up Nudge from Sabrina Carpenter",
+      "message": "Task \"Submit UP Fair 2026 catering deposit OR & voucher\" is overdue by 2 days. Please upload verified OR today.",
+      "createdAt": "2026-12-01T09:15:00Z",
+      "read": false
+    },
+    {
+      "id": "n-2",
+      "recipientId": "u-chloe",
+      "type": "nudge",
+      "title": "Follow-Up Nudge from Zara Larsson",
+      "message": "Please follow up with MetroPay CFO office on Platinum MOA countersignature before Dec 3.",
+      "createdAt": "2026-11-30T14:20:00Z",
+      "read": false
+    },
+    {
+      "id": "n-3",
+      "recipientId": "u-maya",
+      "type": "access_request",
+      "title": "Access Request: Finance Master Ledger",
+      "message": "Rhyxczy Inocencio (Operations) requested temporary view access to \"Master Org Ledger & Budget Allocation Sheet\".",
+      "createdAt": "2026-11-30T18:45:00Z",
+      "read": false
+    }
+  ],
+  "accessRequests": [
+    {
+      "id": "ar-1",
+      "requesterId": "u-dana",
+      "resourceType": "library_file",
+      "resourceId": "f-3",
+      "resourceName": "Master Org Ledger & Budget Allocation Sheet",
+      "targetDepartmentId": "finance",
+      "reason": "Need to confirm remaining Operations AV budget cap before signing backup generator quote.",
+      "status": "Approved",
+      "createdAt": "2026-11-30T18:45:00Z",
+      "resolvedBy": "Sabrina Carpenter",
+      "resolvedAt": "2026-12-02T08:40:15Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "al-6ba95b94",
+      "timestamp": "2026-12-02T14:14:29Z",
+      "actorName": "Olivia Rodrigo",
+      "action": "Created Chat Channel",
+      "target": "#up-fair-core-team",
+      "category": "Chat"
+    },
+    {
+      "id": "al-89acd138",
+      "timestamp": "2026-12-02T14:11:49Z",
+      "actorName": "Olivia Rodrigo",
+      "action": "Created Chat Channel",
+      "target": "#yes-i",
+      "category": "Chat"
+    },
+    {
+      "id": "al-0be2416f",
+      "timestamp": "2026-12-02T12:28:57Z",
+      "actorName": "Olivia Rodrigo",
+      "action": "Reactivated Member Account",
+      "target": "Elise Logan · Historical logs preserved",
+      "category": "RBAC"
+    },
+    {
+      "id": "al-623ad5ec",
+      "timestamp": "2026-12-02T12:28:56Z",
+      "actorName": "Olivia Rodrigo",
+      "action": "Offboarded Member (Access Revoked)",
+      "target": "Elise Logan · Historical logs preserved",
+      "category": "RBAC"
+    },
+    {
+      "id": "al-7b3f459c",
+      "timestamp": "2026-12-02T12:28:55Z",
+      "actorName": "Olivia Rodrigo",
+      "action": "Reactivated Member Account",
+      "target": "Sabrina Carpenter · Historical logs preserved",
+      "category": "RBAC"
+    },
+    {
+      "id": "al-d0afdeea",
+      "timestamp": "2026-12-02T12:28:54Z",
+      "actorName": "Olivia Rodrigo",
+      "action": "Offboarded Member (Access Revoked)",
+      "target": "Sabrina Carpenter · Historical logs preserved",
+      "category": "RBAC"
+    },
+    {
+      "id": "al-67e12ed5",
+      "timestamp": "2026-12-02T08:42:09Z",
+      "actorName": "Olivia Rodrigo",
+      "action": "Updated Department Assignment",
+      "target": "Olivia Dean (Operations → Creatives)",
+      "category": "RBAC"
+    },
+    {
+      "id": "al-bf03a33f",
+      "timestamp": "2026-12-02T08:40:15Z",
+      "actorName": "Sabrina Carpenter",
+      "action": "Approved Access Request",
+      "target": "Master Org Ledger & Budget Allocation Sheet",
+      "category": "RBAC"
+    },
+    {
+      "id": "al-543adaa1",
+      "timestamp": "2026-12-02T08:21:27Z",
+      "actorName": "Olivia Rodrigo",
+      "action": "Updated Sponsored Projects",
+      "target": "Veloce Design Studio -> UI/UX Portfolio Review & Workshop",
+      "category": "CRM"
+    },
+    {
+      "id": "al-7918dfcf",
+      "timestamp": "2026-12-02T08:21:12Z",
+      "actorName": "Olivia Rodrigo",
+      "action": "Updated Sponsored Projects",
+      "target": "Veloce Design Studio -> 2026 Career Fair, UI/UX Portfolio Review & Workshop",
+      "category": "CRM"
+    },
+    {
+      "id": "al-1",
+      "timestamp": "2026-12-01T09:15:00Z",
+      "actorName": "Sabrina Carpenter",
+      "action": "Sent Follow-Up Nudge",
+      "target": "Elise Logan · Catering Deposit OR",
+      "category": "Task"
+    },
+    {
+      "id": "al-2",
+      "timestamp": "2026-11-28T16:30:00Z",
+      "actorName": "Zara Larsson",
+      "action": "Updated Partner Timeline",
+      "target": "MetroPay FinTech (MOA Signing)",
+      "category": "CRM"
+    },
+    {
+      "id": "al-3",
+      "timestamp": "2026-06-15T12:00:00Z",
+      "actorName": "Olivia Rodrigo",
+      "action": "Offboarded Alumni Account",
+      "target": "Taylor Swift (Preserved 14 historical logs)",
+      "category": "RBAC"
+    },
+    {
+      "id": "al-4",
+      "timestamp": "2026-06-15T12:02:00Z",
+      "actorName": "Olivia Rodrigo",
+      "action": "Offboarded Alumni Account",
+      "target": "Bianca Ocampo (Preserved 9 financial logs)",
+      "category": "RBAC"
+    }
+  ],
+  "driveFolders": [
+    {
+      "id": "df-org-shared",
+      "name": "UP Diliman Org Workspace (Shared)",
+      "parentId": null,
+      "departmentId": "hr",
+      "ownerId": "u-maya",
+      "permissions": [
+        {
+          "targetType": "org",
+          "targetId": "all",
+          "level": "view"
+        },
+        {
+          "targetType": "role",
+          "targetId": "dept_president",
+          "level": "edit"
+        }
+      ],
+      "starredBy": [
+        "u-maya"
+      ],
+      "trashed": false,
+      "createdAt": "2026-09-01T08:00:00Z",
+      "updatedAt": "2026-11-28T10:00:00Z"
+    },
+    {
+      "id": "df-mktg",
+      "name": "Marketing & Sponsorships",
+      "parentId": null,
+      "departmentId": "marketing",
+      "ownerId": "u-liam",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "marketing",
+          "level": "edit"
+        }
+      ],
+      "starredBy": [
+        "u-liam",
+        "u-chloe"
+      ],
+      "trashed": false,
+      "createdAt": "2026-09-02T09:00:00Z",
+      "updatedAt": "2026-11-30T15:00:00Z"
+    },
+    {
+      "id": "df-fin",
+      "name": "Finance Treasury & Audits",
+      "parentId": null,
+      "departmentId": "finance",
+      "ownerId": "u-marcus",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "finance",
+          "level": "edit"
+        }
+      ],
+      "starredBy": [
+        "u-marcus"
+      ],
+      "trashed": false,
+      "createdAt": "2026-09-03T09:00:00Z",
+      "updatedAt": "2026-11-29T11:00:00Z"
+    },
+    {
+      "id": "df-ops",
+      "name": "Operations & Event Runbooks",
+      "parentId": null,
+      "departmentId": "operations",
+      "ownerId": "u-noah",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "operations",
+          "level": "edit"
+        },
+        {
+          "targetType": "department",
+          "targetId": "creatives",
+          "level": "comment"
+        }
+      ],
+      "starredBy": [
+
+      ],
+      "trashed": false,
+      "createdAt": "2026-09-04T09:00:00Z",
+      "updatedAt": "2026-11-27T14:00:00Z"
+    },
+    {
+      "id": "df-creat",
+      "name": "Creatives Brand & Pubmats",
+      "parentId": null,
+      "departmentId": "creatives",
+      "ownerId": "u-aria",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "creatives",
+          "level": "edit"
+        },
+        {
+          "targetType": "department",
+          "targetId": "marketing",
+          "level": "view"
+        }
+      ],
+      "starredBy": [
+
+      ],
+      "trashed": false,
+      "createdAt": "2026-09-05T09:00:00Z",
+      "updatedAt": "2026-11-26T16:00:00Z"
+    }
+  ],
+  "driveFiles": [
+    {
+      "id": "dfile-doc-1",
+      "name": "UP Fair 2026 Master Brief.doc",
+      "kind": "doc",
+      "mimeType": "application/vnd.iskorg.doc",
+      "sizeBytes": 938,
+      "storageKey": null,
+      "folderId": "df-org-shared",
+      "departmentId": "hr",
+      "ownerId": "u-maya",
+      "permissions": [
+        {
+          "targetType": "org",
+          "targetId": "all",
+          "level": "comment"
+        }
+      ],
+      "starredBy": [
+        "u-maya",
+        "u-chloe"
+      ],
+      "trashed": false,
+      "createdAt": "2026-11-10T08:00:00Z",
+      "updatedAt": "2026-12-02T08:40:30Z"
+    },
+    {
+      "id": "dfile-sheet-1",
+      "name": "TechBiz Budget & Liquidation Tracker.sheet",
+      "kind": "sheet",
+      "mimeType": "application/vnd.iskorg.sheet",
+      "sizeBytes": 24100,
+      "storageKey": null,
+      "folderId": "df-fin",
+      "departmentId": "finance",
+      "ownerId": "u-marcus",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "finance",
+          "level": "edit"
+        }
+      ],
+      "starredBy": [
+        "u-marcus"
+      ],
+      "trashed": false,
+      "createdAt": "2026-11-12T09:15:00Z",
+      "updatedAt": "2026-11-30T17:20:00Z"
+    },
+    {
+      "id": "dfile-slide-1",
+      "name": "UP Diliman Sponsorship Pitch Deck AY26-27.slide",
+      "kind": "slide",
+      "mimeType": "application/vnd.iskorg.slide",
+      "sizeBytes": 42800,
+      "storageKey": null,
+      "folderId": "df-mktg",
+      "departmentId": "marketing",
+      "ownerId": "u-liam",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "marketing",
+          "level": "edit"
+        },
+        {
+          "targetType": "user",
+          "targetId": "u-aria",
+          "level": "comment"
+        }
+      ],
+      "starredBy": [
+        "u-liam"
+      ],
+      "trashed": false,
+      "createdAt": "2026-11-15T11:00:00Z",
+      "updatedAt": "2026-11-29T13:45:00Z"
+    },
+    {
+      "id": "dfile-up-1",
+      "name": "MetroPay_Platinum_MOA_Draft.pdf",
+      "kind": "upload",
+      "mimeType": "application/pdf",
+      "sizeBytes": 318400,
+      "storageKey": null,
+      "folderId": "df-mktg",
+      "departmentId": "marketing",
+      "ownerId": "u-chloe",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "marketing",
+          "level": "edit"
+        },
+        {
+          "targetType": "department",
+          "targetId": "finance",
+          "level": "view"
+        }
+      ],
+      "starredBy": [
+
+      ],
+      "trashed": false,
+      "createdAt": "2026-11-25T14:10:00Z",
+      "updatedAt": "2026-11-28T16:00:00Z"
+    },
+    {
+      "id": "dfile-up-2",
+      "name": "Malcolm_Theater_Stage_Floorplan.png",
+      "kind": "upload",
+      "mimeType": "image/png",
+      "sizeBytes": 842100,
+      "storageKey": null,
+      "folderId": "df-ops",
+      "departmentId": "operations",
+      "ownerId": "u-dana",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "operations",
+          "level": "edit"
+        }
+      ],
+      "starredBy": [
+
+      ],
+      "trashed": false,
+      "createdAt": "2026-11-21T10:00:00Z",
+      "updatedAt": "2026-11-21T10:00:00Z"
+    },
+    {
+      "id": "dfile-doc-2",
+      "name": "Officer Onboarding Handbook AY26-27.doc",
+      "kind": "doc",
+      "mimeType": "application/vnd.iskorg.doc",
+      "sizeBytes": 14200,
+      "storageKey": null,
+      "folderId": null,
+      "departmentId": "hr",
+      "ownerId": "u-enzo",
+      "permissions": [
+        {
+          "targetType": "org",
+          "targetId": "all",
+          "level": "view"
+        }
+      ],
+      "starredBy": [
+        "u-enzo"
+      ],
+      "trashed": false,
+      "createdAt": "2026-10-05T08:00:00Z",
+      "updatedAt": "2026-11-20T09:00:00Z"
+    }
+  ],
+  "chatChannels": [
+    {
+      "id": "ch-general",
+      "kind": "channel",
+      "name": "general-org",
+      "departmentId": null,
+      "memberIds": [
+        "u-maya",
+        "u-liam",
+        "u-chloe",
+        "u-marcus",
+        "u-sofia",
+        "u-aria",
+        "u-ethan",
+        "u-noah",
+        "u-dana",
+        "u-enzo"
+      ],
+      "createdById": "u-maya",
+      "createdAt": "2026-09-01T08:00:00Z"
+    },
+    {
+      "id": "ch-execom",
+      "kind": "channel",
+      "name": "leadership-council",
+      "departmentId": null,
+      "memberIds": [
+        "u-maya",
+        "u-liam",
+        "u-marcus",
+        "u-aria",
+        "u-noah",
+        "u-enzo"
+      ],
+      "createdById": "u-maya",
+      "createdAt": "2026-09-01T08:05:00Z"
+    },
+    {
+      "id": "ch-marketing",
+      "kind": "channel",
+      "name": "marketing-partnerships",
+      "departmentId": "marketing",
+      "memberIds": [
+        "u-maya",
+        "u-liam",
+        "u-chloe"
+      ],
+      "createdById": "u-liam",
+      "createdAt": "2026-09-02T09:00:00Z"
+    },
+    {
+      "id": "ch-finance",
+      "kind": "channel",
+      "name": "finance-treasury",
+      "departmentId": "finance",
+      "memberIds": [
+        "u-maya",
+        "u-marcus",
+        "u-sofia"
+      ],
+      "createdById": "u-marcus",
+      "createdAt": "2026-09-02T09:10:00Z"
+    },
+    {
+      "id": "ch-operations",
+      "kind": "channel",
+      "name": "operations-events",
+      "departmentId": "operations",
+      "memberIds": [
+        "u-maya",
+        "u-noah",
+        "u-dana"
+      ],
+      "createdById": "u-noah",
+      "createdAt": "2026-09-02T09:20:00Z"
+    },
+    {
+      "id": "ch-creatives",
+      "kind": "channel",
+      "name": "creatives-studio",
+      "departmentId": "creatives",
+      "memberIds": [
+        "u-maya",
+        "u-aria",
+        "u-ethan"
+      ],
+      "createdById": "u-aria",
+      "createdAt": "2026-09-02T09:30:00Z"
+    },
+    {
+      "id": "ch-hr",
+      "kind": "channel",
+      "name": "hr-turnover",
+      "departmentId": "hr",
+      "memberIds": [
+        "u-maya",
+        "u-enzo"
+      ],
+      "createdById": "u-enzo",
+      "createdAt": "2026-09-02T09:40:00Z"
+    },
+    {
+      "id": "ch-dm-maya-liam",
+      "kind": "dm",
+      "name": "Maya & Liam",
+      "departmentId": null,
+      "memberIds": [
+        "u-liam",
+        "u-maya"
+      ],
+      "createdById": "u-maya",
+      "createdAt": "2026-11-28T10:00:00Z"
+    },
+    {
+      "id": "ch-dm-c545f7b6",
+      "kind": "dm",
+      "name": "Samantha Carambas",
+      "departmentId": null,
+      "memberIds": [
+        "u-chloe",
+        "u-liam"
+      ],
+      "createdById": "u-liam",
+      "createdAt": "2026-12-02T13:44:44Z"
+    },
+    {
+      "id": "ch-e6dc602f",
+      "kind": "group",
+      "name": "yes-i",
+      "departmentId": null,
+      "memberIds": [
+        "u-chloe",
+        "u-sofia",
+        "u-ethan",
+        "u-dana",
+        "u-miah",
+        "u-maya"
+      ],
+      "createdById": "u-maya",
+      "createdAt": "2026-12-02T14:11:49Z"
+    },
+    {
+      "id": "ch-f17fdbcf",
+      "kind": "group",
+      "name": "UP Fair Core Team",
+      "departmentId": null,
+      "memberIds": [
+        "u-marcus",
+        "u-sofia",
+        "u-aria",
+        "u-ethan",
+        "u-noah",
+        "u-maya"
+      ],
+      "createdById": "u-maya",
+      "createdAt": "2026-12-02T14:14:29Z"
+    }
+  ],
+  "chatMessages": [
+    {
+      "id": "cmsg-1",
+      "channelId": "ch-general",
+      "senderId": "u-maya",
+      "body": "Welcome to UP Diliman AY 2026–2027! Please review the UP Fair 2026 Master Brief before Friday's alignment.",
+      "mentions": [
+
+      ],
+      "attachmentFileIds": [
+        "dfile-doc-1"
+      ],
+      "meetRoomId": null,
+      "createdAt": "2026-12-01T08:30:00Z"
+    },
+    {
+      "id": "cmsg-2",
+      "channelId": "ch-general",
+      "senderId": "u-noah",
+      "body": "@Adela Jergova Malcolm Theater stage dimensions are uploaded to Operations Drive for the backdrop layout!",
+      "mentions": [
+        "u-aria"
+      ],
+      "attachmentFileIds": [
+        "dfile-up-2"
+      ],
+      "meetRoomId": null,
+      "createdAt": "2026-12-01T09:10:00Z"
+    },
+    {
+      "id": "cmsg-3",
+      "channelId": "ch-marketing",
+      "senderId": "u-liam",
+      "body": "@Samantha Carambas please send the latest MetroPay MOA draft for CFO countersignature today.",
+      "mentions": [
+        "u-chloe"
+      ],
+      "attachmentFileIds": [
+        "dfile-up-1"
+      ],
+      "meetRoomId": null,
+      "createdAt": "2026-12-01T10:15:00Z"
+    },
+    {
+      "id": "cmsg-4",
+      "channelId": "ch-dm-maya-liam",
+      "senderId": "u-liam",
+      "body": "Updated the UP Diliman Sponsorship Pitch Deck slides for MetroPay and Apex Ventures.",
+      "mentions": [
+        "u-maya"
+      ],
+      "attachmentFileIds": [
+        "dfile-slide-1"
+      ],
+      "meetRoomId": null,
+      "createdAt": "2026-12-01T11:00:00Z"
+    },
+    {
+      "id": "cmsg-c88f6527",
+      "channelId": "ch-dm-c545f7b6",
+      "senderId": "u-liam",
+      "body": "hi",
+      "mentions": [
+
+      ],
+      "attachmentFileIds": [
+
+      ],
+      "meetRoomId": null,
+      "createdAt": "2026-12-02T13:44:47Z"
+    },
+    {
+      "id": "cmsg-abbc9866",
+      "channelId": "ch-e6dc602f",
+      "senderId": "u-maya",
+      "body": "wassup",
+      "mentions": [
+
+      ],
+      "attachmentFileIds": [
+
+      ],
+      "meetRoomId": null,
+      "createdAt": "2026-12-02T14:11:55Z"
+    }
+  ],
+  "chatReadState": {
+    "ch-general:u-maya": "2026-12-02T14:16:59Z",
+    "ch-marketing:u-liam": "2026-12-02T13:44:30Z",
+    "ch-dm-maya-liam:u-liam": "2026-12-02T13:44:37Z",
+    "ch-execom:u-maya": "2026-12-02T14:05:00Z",
+    "ch-marketing:u-maya": "2026-12-02T14:05:01Z",
+    "ch-finance:u-maya": "2026-12-02T14:05:03Z",
+    "ch-operations:u-maya": "2026-12-02T14:14:06Z",
+    "ch-hr:u-maya": "2026-12-02T14:14:03Z",
+    "ch-dm-maya-liam:u-maya": "2026-12-02T08:06:41Z",
+    "ch-general:u-marcus": "2026-12-02T08:40:22Z",
+    "ch-general:u-liam": "2026-12-02T13:44:26Z",
+    "ch-execom:u-liam": "2026-12-02T13:44:29Z",
+    "ch-dm-c545f7b6:u-liam": "2026-12-02T13:44:47Z",
+    "ch-dm-c545f7b6:u-chloe": "2026-12-02T13:44:56Z",
+    "ch-e6dc602f:u-maya": "2026-12-02T14:17:06Z",
+    "ch-e6dc602f:u-chloe": "2026-12-02T14:12:08Z",
+    "ch-f17fdbcf:u-maya": "2026-12-02T14:14:30Z"
+  },
+  "docContents": {
+    "dfile-doc-1": {
+      "fileId": "dfile-doc-1",
+      "delta": {
+        "ops": [
+          {
+            "insert": "UP Fair 2026 — Master Brief"
+          },
+          {
+            "attributes": {
+              "header": 1
+            },
+            "insert": "\n"
+          },
+          {
+            "attributes": {
+              "bold": true
+            },
+            "insert": "Event Overview"
+          },
+          {
+            "insert": "\nDates: December 18–19, 2026 · Venue: UP Diliman Malcolm Theater\nExpected Attendees: 600+ UP Diliman students, 12 industry speakers, 8 partner booths.\n\n"
+          },
+          {
+            "attributes": {
+              "bold": true
+            },
+            "insert": "Departmental Action Items"
+          },
+          {
+            "insert": "\nMarketing: Finalize MetroPay Platinum MOA & Horizon Telecom pitch."
+          },
+          {
+            "attributes": {
+              "list": "bullet"
+            },
+            "insert": "\n"
+          },
+          {
+            "insert": "Operations: Lock Malcolm Theater AV, lapel mics, and catering deposit."
+          },
+          {
+            "attributes": {
+              "list": "bullet"
+            },
+            "insert": "\n"
+          },
+          {
+            "insert": "Creatives: Ship Keynote Countdown 5-slide pubmat series."
+          },
+          {
+            "attributes": {
+              "list": "bullet"
+            },
+            "insert": "\n"
+          }
+        ]
+      },
+      "plainText": "UP Fair 2026 — Master Brief\nEvent Overview\nDates: December 18–19, 2026 · Venue: UP Diliman Malcolm Theater\nExpected Attendees: 600+ UP Diliman students, 12 industry speakers, 8 partner booths.\n\nDepartmental Action Items\nMarketing: Finalize MetroPay Platinum MOA & Horizon Telecom pitch.\nOperations: Lock Malcolm Theater AV, lapel mics, and catering deposit.\nCreatives: Ship Keynote Countdown 5-slide pubmat series.",
+      "updatedById": "u-marcus",
+      "updatedByName": "Sabrina Carpenter",
+      "updatedAt": "2026-12-02T08:40:30Z",
+      "revisions": [
+        {
+          "id": "rev-1",
+          "author": "Olivia Rodrigo",
+          "at": "2026-12-01T10:30:00Z",
+          "note": "Updated speaker and venue logistics."
+        }
+      ]
+    },
+    "dfile-doc-2": {
+      "fileId": "dfile-doc-2",
+      "delta": {
+        "ops": [
+          {
+            "insert": "UP Diliman Officer Onboarding Handbook AY 2026–2027"
+          },
+          {
+            "insert": "\n",
+            "attributes": {
+              "header": 1
+            }
+          },
+          {
+            "insert": "Welcome incoming officers! All department templates, MOAs, and liquidation sheets live in IskOrg Drive.\n\n"
+          },
+          {
+            "insert": "Turnover Checklist",
+            "attributes": {
+              "bold": true
+            }
+          },
+          {
+            "insert": "\nVerify your assigned Department in Member Profile."
+          },
+          {
+            "insert": "\n",
+            "attributes": {
+              "list": "ordered"
+            }
+          },
+          {
+            "insert": "Review your department's Shared Library and Drive folder."
+          },
+          {
+            "insert": "\n",
+            "attributes": {
+              "list": "ordered"
+            }
+          },
+          {
+            "insert": "Confirm graduating alumni accounts are offboarded in Admin Controls."
+          },
+          {
+            "insert": "\n",
+            "attributes": {
+              "list": "ordered"
+            }
+          }
+        ]
+      },
+      "plainText": "UP Diliman Officer Onboarding Handbook AY 2026–2027 Welcome incoming officers! Turnover Checklist",
+      "updatedById": "u-enzo",
+      "updatedByName": "Niki Zefanya",
+      "updatedAt": "2026-11-20T09:00:00Z",
+      "revisions": [
+        {
+          "id": "rev-2",
+          "author": "Niki Zefanya",
+          "at": "2026-11-20T09:00:00Z",
+          "note": "Published AY 2026–2027 onboarding checklist."
+        }
+      ]
+    }
+  },
+  "mailMessages": [
+    {
+      "id": "mail-1",
+      "threadId": "thr-1",
+      "fromId": "u-liam",
+      "toIds": [
+        "u-maya",
+        "u-marcus"
+      ],
+      "ccIds": [
+        "u-chloe"
+      ],
+      "subject": "MetroPay Platinum MOA Ready for President Review",
+      "body": "Hi Maya and Marcus,\n\nAttached is the updated MetroPay Platinum MOA draft from Drive. Legal has cleared Section 4 and CFO countersignature is scheduled for Dec 3.\n\nBest,\nZara Larsson",
+      "attachmentFileIds": [
+        "dfile-up-1"
+      ],
+      "inReplyToId": null,
+      "isDraft": false,
+      "createdAt": "2026-12-01T08:15:00Z",
+      "updatedAt": "2026-12-01T08:15:00Z"
+    },
+    {
+      "id": "mail-2",
+      "threadId": "thr-2",
+      "fromId": "u-noah",
+      "toIds": [
+        "u-maya",
+        "u-aria"
+      ],
+      "ccIds": [
+        "u-dana"
+      ],
+      "subject": "Malcolm Theater Stage Dimensions & Tech Check",
+      "body": "Hello team,\n\nSharing the Malcolm Theater stage floorplan from Operations Drive so Creatives can finalize the LED wall backdrop dimensions before Dec 5.\n\nThanks,\nOlivia Dean",
+      "attachmentFileIds": [
+        "dfile-up-2"
+      ],
+      "inReplyToId": null,
+      "isDraft": false,
+      "createdAt": "2026-12-01T09:40:00Z",
+      "updatedAt": "2026-12-01T09:40:00Z"
+    },
+    {
+      "id": "mail-3",
+      "threadId": "thr-3",
+      "fromId": "u-maya",
+      "toIds": [
+        "u-enzo"
+      ],
+      "ccIds": [
+
+      ],
+      "subject": "IskoStride 2026 Agenda Draft",
+      "body": "Hi Enzo,\n\nLet's include the AY 2026-2027 Officer Onboarding Handbook link in the GA packet.\n\n- Maya",
+      "attachmentFileIds": [
+        "dfile-doc-2"
+      ],
+      "inReplyToId": null,
+      "isDraft": true,
+      "createdAt": "2026-12-01T11:20:00Z",
+      "updatedAt": "2026-12-01T11:20:00Z"
+    }
+  ],
+  "mailStates": {
+    "mail-1:u-liam": {
+      "folder": "sent",
+      "read": true
+    },
+    "mail-1:u-maya": {
+      "folder": "inbox",
+      "read": false
+    },
+    "mail-1:u-marcus": {
+      "folder": "inbox",
+      "read": false
+    },
+    "mail-1:u-chloe": {
+      "folder": "inbox",
+      "read": true
+    },
+    "mail-2:u-noah": {
+      "folder": "sent",
+      "read": true
+    },
+    "mail-2:u-maya": {
+      "folder": "inbox",
+      "read": true
+    },
+    "mail-2:u-aria": {
+      "folder": "inbox",
+      "read": false
+    },
+    "mail-2:u-dana": {
+      "folder": "inbox",
+      "read": true
+    },
+    "mail-3:u-maya": {
+      "folder": "drafts",
+      "read": true
+    }
+  },
+  "meetRooms": [
+    {
+      "id": "meet-summit",
+      "code": "upd-summit27",
+      "title": "UP Fair 2026 — Leadership Sync",
+      "hostId": "u-maya",
+      "channelId": "ch-general",
+      "eventId": "ev-summit",
+      "invitedIds": [
+        "u-maya",
+        "u-liam",
+        "u-marcus",
+        "u-aria",
+        "u-noah",
+        "u-enzo"
+      ],
+      "participantIds": [
+        "u-maya",
+        "u-noah"
+      ],
+      "orgOpen": true,
+      "jitsiRoomName": "IskOrg-UPDiliman-upd-summit27",
+      "status": "active",
+      "messages": [
+        {
+          "id": "mm-1",
+          "senderId": "u-maya",
+          "senderName": "Olivia Rodrigo",
+          "body": "Welcome everyone! Let's review Malcolm Theater AV and MetroPay MOA status.",
+          "createdAt": "2026-12-01T14:00:00Z"
+        }
+      ],
+      "createdAt": "2026-12-01T14:00:00Z",
+      "endedAt": null
+    },
+    {
+      "id": "meet-mktg",
+      "code": "upd-mktg01",
+      "title": "Marketing Sponsorship Pipeline Check-In",
+      "hostId": "u-liam",
+      "channelId": "ch-marketing",
+      "eventId": null,
+      "invitedIds": [
+        "u-liam",
+        "u-chloe",
+        "u-maya"
+      ],
+      "participantIds": [
+        "u-liam",
+        "u-maya",
+        "u-chloe"
+      ],
+      "orgOpen": false,
+      "jitsiRoomName": "IskOrg-UPDiliman-upd-mktg01",
+      "status": "active",
+      "messages": [
+        {
+          "id": "mm-2",
+          "senderId": "u-liam",
+          "senderName": "Zara Larsson",
+          "body": "Join here when ready to walk through Horizon Telecom deck.",
+          "createdAt": "2026-12-01T15:00:00Z"
+        }
+      ],
+      "createdAt": "2026-12-01T15:00:00Z",
+      "endedAt": null
+    }
+  ],
+  "sheetWorkbooks": {
+    "dfile-sheet-1": {
+      "fileId": "dfile-sheet-1",
+      "activeSheetIndex": 0,
+      "updatedById": "u-marcus",
+      "updatedByName": "Sabrina Carpenter",
+      "updatedAt": "2026-11-30T17:20:00Z",
+      "sheets": [
+        {
+          "name": "TechBiz Budget",
+          "rows": 20,
+          "cols": 8,
+          "cells": {
+            "A1": {
+              "raw": "Line Item",
+              "format": {
+                "bold": true,
+                "bg": "#fdf2f2",
+                "color": "#7b1113"
+              }
+            },
+            "B1": {
+              "raw": "Allocated",
+              "format": {
+                "bold": true,
+                "bg": "#fdf2f2",
+                "color": "#7b1113",
+                "align": "right"
+              }
+            },
+            "C1": {
+              "raw": "Actual",
+              "format": {
+                "bold": true,
+                "bg": "#fdf2f2",
+                "color": "#7b1113",
+                "align": "right"
+              }
+            },
+            "D1": {
+              "raw": "Status",
+              "format": {
+                "bold": true,
+                "bg": "#fdf2f2",
+                "color": "#7b1113"
+              }
+            },
+            "A2": {
+              "raw": "Malcolm Theater AV & LED",
+              "format": {
+              }
+            },
+            "B2": {
+              "raw": "55000",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "C2": {
+              "raw": "48000",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "D2": {
+              "raw": "=IF(C2>B2,\"Over\",\"Within\")",
+              "format": {
+                "bold": true
+              }
+            },
+            "A3": {
+              "raw": "VIP & Speaker Catering",
+              "format": {
+              }
+            },
+            "B3": {
+              "raw": "40000",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "C3": {
+              "raw": "36500",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "D3": {
+              "raw": "=IF(C3>B3,\"Over\",\"Within\")",
+              "format": {
+                "bold": true
+              }
+            },
+            "A4": {
+              "raw": "Print, Lanyards & Badges",
+              "format": {
+              }
+            },
+            "B4": {
+              "raw": "20000",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "C4": {
+              "raw": "24000",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "D4": {
+              "raw": "=IF(C4>B4,\"Over\",\"Within\")",
+              "format": {
+                "bold": true,
+                "color": "#b91c1c"
+              }
+            },
+            "A5": {
+              "raw": "Contingency Reserve",
+              "format": {
+              }
+            },
+            "B5": {
+              "raw": "30000",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "C5": {
+              "raw": "0",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "D5": {
+              "raw": "=IF(C5>B5,\"Over\",\"Within\")",
+              "format": {
+                "bold": true
+              }
+            },
+            "A6": {
+              "raw": "Total Budget",
+              "format": {
+                "bold": true,
+                "bg": "#f7f3f3"
+              }
+            },
+            "B6": {
+              "raw": "=SUM(B2:B5)",
+              "format": {
+                "bold": true,
+                "bg": "#f7f3f3",
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "C6": {
+              "raw": "=SUM(C2:C5)",
+              "format": {
+                "bold": true,
+                "bg": "#f7f3f3",
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "D6": {
+              "raw": "=IF(C6>B6,\"Over\",\"Within\")",
+              "format": {
+                "bold": true,
+                "bg": "#f7f3f3"
+              }
+            },
+            "A7": {
+              "raw": "Average Item",
+              "format": {
+                "italic": true
+              }
+            },
+            "B7": {
+              "raw": "=AVERAGE(B2:B5)",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "C7": {
+              "raw": "=AVERAGE(C2:C5)",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "A8": {
+              "raw": "Item Count",
+              "format": {
+                "italic": true
+              }
+            },
+            "B8": {
+              "raw": "=COUNT(B2:B5)",
+              "format": {
+                "align": "right"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "slideDecks": {
+    "dfile-slide-1": {
+      "fileId": "dfile-slide-1",
+      "theme": "up-maroon",
+      "updatedById": "u-liam",
+      "updatedByName": "Zara Larsson",
+      "updatedAt": "2026-11-29T13:45:00Z",
+      "slides": [
+        {
+          "id": "sl-1",
+          "title": "Sponsorship Pitch Cover",
+          "notes": "Introduce Association of Business Administration Majors (ABAM) flagship summit.",
+          "elements": [
+            {
+              "id": "el-1",
+              "type": "shape",
+              "shapeKind": "badge",
+              "x": 60,
+              "y": 54,
+              "w": 250,
+              "h": 36,
+              "text": "UP DILIMAN · AY 2026–2027",
+              "bg": "#7b1113",
+              "color": "#ffffff",
+              "fontSize": 13,
+              "bold": true
+            },
+            {
+              "id": "el-2",
+              "type": "text",
+              "x": 60,
+              "y": 116,
+              "w": 660,
+              "h": 88,
+              "text": "UP Diliman Sponsorship Pitch Deck",
+              "fontSize": 36,
+              "bold": true,
+              "color": "#1a1111",
+              "bg": "transparent"
+            },
+            {
+              "id": "el-3",
+              "type": "text",
+              "x": 60,
+              "y": 216,
+              "w": 600,
+              "h": 54,
+              "text": "Partner with 2,400+ student builders, founders & analysts across UP Fair 2026 & Diliman Matcha & Ube Fest 2026.",
+              "fontSize": 17,
+              "bold": false,
+              "color": "#534242",
+              "bg": "transparent"
+            }
+          ]
+        },
+        {
+          "id": "sl-2",
+          "title": "Sponsorship Tiers",
+          "notes": "Walk through Platinum vs Gold vs Silver deliverables.",
+          "elements": [
+            {
+              "id": "el-4",
+              "type": "text",
+              "x": 60,
+              "y": 46,
+              "w": 520,
+              "h": 50,
+              "text": "Partnership Tiers & Benefits",
+              "fontSize": 28,
+              "bold": true,
+              "color": "#7b1113",
+              "bg": "transparent"
+            },
+            {
+              "id": "el-5",
+              "type": "shape",
+              "shapeKind": "rect",
+              "x": 60,
+              "y": 120,
+              "w": 205,
+              "h": 190,
+              "text": "PLATINUM · ₱60,000\n2 Keynote Slots\nMain Atrium Booth\nResume Book",
+              "bg": "#7b1113",
+              "color": "#ffffff",
+              "fontSize": 15,
+              "bold": true
+            },
+            {
+              "id": "el-6",
+              "type": "shape",
+              "shapeKind": "rect",
+              "x": 285,
+              "y": 120,
+              "w": 205,
+              "h": 190,
+              "text": "GOLD · ₱45,000\nWorkshop Track\nPartner Booth\nSocial Spotlight",
+              "bg": "#fdf2f2",
+              "color": "#7b1113",
+              "fontSize": 15,
+              "bold": true
+            },
+            {
+              "id": "el-7",
+              "type": "shape",
+              "shapeKind": "rect",
+              "x": 510,
+              "y": 120,
+              "w": 205,
+              "h": 190,
+              "text": "SILVER · ₱25,000\nJudge Seat\nStage Branding\nSwag Distribution",
+              "bg": "#f7f3f3",
+              "color": "#1a1111",
+              "fontSize": 15,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": "sl-3",
+          "title": "Reach & Impact",
+          "notes": "Share past year conversion numbers.",
+          "elements": [
+            {
+              "id": "el-8",
+              "type": "text",
+              "x": 60,
+              "y": 50,
+              "w": 580,
+              "h": 50,
+              "text": "Proven UP Diliman Talent Pipeline",
+              "fontSize": 28,
+              "bold": true,
+              "color": "#7b1113",
+              "bg": "transparent"
+            },
+            {
+              "id": "el-9",
+              "type": "shape",
+              "shapeKind": "circle",
+              "x": 90,
+              "y": 135,
+              "w": 170,
+              "h": 170,
+              "text": "600+\nSummit\nDelegates",
+              "bg": "#fdf2f2",
+              "color": "#7b1113",
+              "fontSize": 18,
+              "bold": true
+            },
+            {
+              "id": "el-10",
+              "type": "shape",
+              "shapeKind": "circle",
+              "x": 300,
+              "y": 135,
+              "w": 170,
+              "h": 170,
+              "text": "30\nMatcha & Ube Fest 2026\nTeams",
+              "bg": "#fdf2f2",
+              "color": "#7b1113",
+              "fontSize": 18,
+              "bold": true
+            },
+            {
+              "id": "el-11",
+              "type": "shape",
+              "shapeKind": "circle",
+              "x": 510,
+              "y": 135,
+              "w": 170,
+              "h": 170,
+              "text": "180+\nInternship\nResumes",
+              "bg": "#7b1113",
+              "color": "#ffffff",
+              "fontSize": 18,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "accessGrants": [
+    {
+      "memberId": "u-dana",
+      "resourceType": "library_file",
+      "resourceId": "f-3",
+      "grantedBy": "Sabrina Carpenter"
+    }
+  ],
+  "orgApplications": [
+
+  ],
+  "memberSchedules": [
+    {
+      "id": "sch-1",
+      "memberId": "u-liam",
+      "departmentId": "marketing",
+      "title": "Sponsor Follow-Up Calls",
+      "date": "2026-12-03",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "category": "Org Meeting"
+    },
+    {
+      "id": "sch-2",
+      "memberId": "u-chloe",
+      "departmentId": "marketing",
+      "title": "BA 170 Marketing Analytics Class",
+      "date": "2026-12-03",
+      "startTime": "13:00",
+      "endTime": "14:30",
+      "category": "Class"
+    },
+    {
+      "id": "sch-3",
+      "memberId": "u-chloe",
+      "departmentId": "marketing",
+      "title": "Career Fair Deck Revisions",
+      "date": "2026-12-04",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "category": "Task Focus"
+    },
+    {
+      "id": "sch-4",
+      "memberId": "u-marcus",
+      "departmentId": "finance",
+      "title": "Treasury & Liquidation Sync",
+      "date": "2026-12-03",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "category": "Org Meeting"
+    },
+    {
+      "id": "sch-5",
+      "memberId": "u-sofia",
+      "departmentId": "finance",
+      "title": "BA 115 Financial Accounting Class",
+      "date": "2026-12-03",
+      "startTime": "14:30",
+      "endTime": "16:00",
+      "category": "Class"
+    },
+    {
+      "id": "sch-6",
+      "memberId": "u-sofia",
+      "departmentId": "finance",
+      "title": "OR Verification & Petty Cash Audit",
+      "date": "2026-12-05",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "category": "Task Focus"
+    },
+    {
+      "id": "sch-7",
+      "memberId": "u-enzo",
+      "departmentId": "hr",
+      "title": "Batch 2 Applicant Screening",
+      "date": "2026-12-03",
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "category": "Task Focus"
+    },
+    {
+      "id": "sch-8",
+      "memberId": "u-miah",
+      "departmentId": "hr",
+      "title": "HR Interview Panel Prep",
+      "date": "2026-12-04",
+      "startTime": "11:00",
+      "endTime": "12:30",
+      "category": "Org Meeting"
+    },
+    {
+      "id": "sch-9",
+      "memberId": "u-noah",
+      "departmentId": "operations",
+      "title": "Sunken Garden Stage Walkthrough",
+      "date": "2026-12-03",
+      "startTime": "09:00",
+      "endTime": "11:00",
+      "category": "Event Shift"
+    },
+    {
+      "id": "sch-10",
+      "memberId": "u-dana",
+      "departmentId": "operations",
+      "title": "Academic Oval Fun Run Marshaling Sync",
+      "date": "2026-12-04",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "category": "Org Meeting"
+    },
+    {
+      "id": "sch-11",
+      "memberId": "u-ethan",
+      "departmentId": "operations",
+      "title": "Vendor Booth Layout Mapping",
+      "date": "2026-12-05",
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "category": "Task Focus"
+    },
+    {
+      "id": "sch-12",
+      "memberId": "u-aria",
+      "departmentId": "creatives",
+      "title": "UP Fair & BACBACAN Pubmat Sprint",
+      "date": "2026-12-03",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "category": "Task Focus"
+    }
+  ],
+  "passwordResets": {
+  }
+}

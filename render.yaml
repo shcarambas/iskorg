@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: iskorg
+    runtime: ruby
+    plan: free
+    buildCommand: bundle install
+    startCommand: bundle exec ruby server.rb
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0

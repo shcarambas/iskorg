@@ -1,0 +1,2437 @@
+{
+  "organization": {
+    "name": "Association of Business Administration Majors (ABAM)",
+    "shortName": "UP Diliman",
+    "academicYear": "AY 2026–2027",
+    "semester": "1st Semester",
+    "ssoDomain": "up.edu.ph",
+    "overallBudget": 300000
+  },
+  "departments": [
+    {
+      "id": "hr",
+      "name": "Human Resources",
+      "shortName": "HR",
+      "accent": "#7f1d1d",
+      "accentSoft": "#faf5f5",
+      "accentBorder": "#e7cbcb",
+      "accentText": "#7f1d1d",
+      "tagline": "Member onboarding, attendance, & officer turnover briefs",
+      "allocatedBudget": 18000
+    },
+    {
+      "id": "finance",
+      "name": "Finance",
+      "shortName": "Finance",
+      "accent": "#881337",
+      "accentSoft": "#fff1f2",
+      "accentBorder": "#fecdd3",
+      "accentText": "#881337",
+      "tagline": "Org treasury, liquidation logs & reimbursement approvals",
+      "allocatedBudget": 60000
+    },
+    {
+      "id": "operations",
+      "name": "Operations",
+      "shortName": "Operations",
+      "accent": "#991b1b",
+      "accentSoft": "#fef2f2",
+      "accentBorder": "#fca5a5",
+      "accentText": "#7f1d1d",
+      "tagline": "Venue bookings, supplier checklists & event run-of-show",
+      "allocatedBudget": 120000
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing",
+      "shortName": "Marketing",
+      "accent": "#b91c1c",
+      "accentSoft": "#fef2f2",
+      "accentBorder": "#fecaca",
+      "accentText": "#991b1b",
+      "tagline": "Sponsorship CRM, partner pipelines & campaign promotions",
+      "allocatedBudget": 45000
+    },
+    {
+      "id": "creatives",
+      "name": "Creatives",
+      "shortName": "Creatives",
+      "accent": "#be123c",
+      "accentSoft": "#fff1f2",
+      "accentBorder": "#fda4af",
+      "accentText": "#9f1239",
+      "tagline": "Pubmat queues, brand systems & visual asset kits",
+      "allocatedBudget": 35000
+    }
+  ],
+  "members": [
+    {
+      "id": "u-maya",
+      "name": "Olivia Rodrigo",
+      "email": "olivia.rodrigo@up.edu.ph",
+      "avatarInitials": "OR",
+      "role": "president",
+      "roleTitle": "President",
+      "departmentId": null,
+      "batch": "Batch 2027 · BS Business Administration",
+      "joinedYear": "AY 2024–2025",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "active",
+      "customStatus": "Reviewing UP Fair 2026 run-of-show"
+    },
+    {
+      "id": "u-liam",
+      "name": "Zara Larsson",
+      "email": "zara.larsson@up.edu.ph",
+      "avatarInitials": "ZL",
+      "role": "dept_president",
+      "roleTitle": "Assistant Vice President for Marketing",
+      "departmentId": "marketing",
+      "batch": "Batch 2027 · BS Business Administration",
+      "joinedYear": "AY 2024–2025",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "active",
+      "customStatus": "Pitching sponsors for 2026 Career Fair"
+    },
+    {
+      "id": "u-chloe",
+      "name": "Samantha Carambas",
+      "email": "samantha.carambas@up.edu.ph",
+      "avatarInitials": "SC",
+      "role": "member",
+      "roleTitle": "Marketing & Partnerships Associate",
+      "departmentId": "marketing",
+      "batch": "Batch 2028 · BS Business Administration",
+      "joinedYear": "AY 2025–2026",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "busy",
+      "customStatus": "In Marketing outreach calls"
+    },
+    {
+      "id": "u-marcus",
+      "name": "Sabrina Carpenter",
+      "email": "sabrina.carpenter@up.edu.ph",
+      "avatarInitials": "SC",
+      "role": "dept_president",
+      "roleTitle": "Assistant Vice President for Finance",
+      "departmentId": "finance",
+      "batch": "Batch 2027 · BS Business Administration",
+      "joinedYear": "AY 2024–2025",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "active",
+      "customStatus": "Auditing overall org budget"
+    },
+    {
+      "id": "u-sofia",
+      "name": "Elise Logan",
+      "email": "elise.logan@up.edu.ph",
+      "avatarInitials": "EL",
+      "role": "member",
+      "roleTitle": "Finance Audit Officer",
+      "departmentId": "finance",
+      "batch": "Batch 2028 · BS Business Administration",
+      "joinedYear": "AY 2025–2026",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "away",
+      "customStatus": "In BA 115 class until 4 PM"
+    },
+    {
+      "id": "u-aria",
+      "name": "Adela Jergova",
+      "email": "adela.jergova@up.edu.ph",
+      "avatarInitials": "AJ",
+      "role": "dept_president",
+      "roleTitle": "Assistant Vice President for Communications",
+      "departmentId": "creatives",
+      "batch": "Batch 2027 · BS Business Administration",
+      "joinedYear": "AY 2024–2025",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "active",
+      "customStatus": "Finalizing BACBACAN 2026 pubmats"
+    },
+    {
+      "id": "u-ethan",
+      "name": "Juaima Verdejo",
+      "email": "juaima.verdejo@up.edu.ph",
+      "avatarInitials": "JV",
+      "role": "member",
+      "roleTitle": "Operations Member",
+      "departmentId": "operations",
+      "batch": "Batch 2029 · BS Business Administration",
+      "joinedYear": "AY 2026–2027",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "active",
+      "customStatus": "Checking venue bookings"
+    },
+    {
+      "id": "u-noah",
+      "name": "Olivia Dean",
+      "email": "olivia.dean@up.edu.ph",
+      "avatarInitials": "OD",
+      "role": "dept_president",
+      "roleTitle": "Assistant Vice President for Operations",
+      "departmentId": "operations",
+      "batch": "Batch 2027 · BS Business Administration",
+      "joinedYear": "AY 2024–2025",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "busy",
+      "customStatus": "Sunken Garden site inspection"
+    },
+    {
+      "id": "u-dana",
+      "name": "Rhyxczy Inocencio",
+      "email": "rhyxczy.inocencio@up.edu.ph",
+      "avatarInitials": "RI",
+      "role": "member",
+      "roleTitle": "Operations Coordinator",
+      "departmentId": "operations",
+      "batch": "Batch 2028 · BS Business Administration",
+      "joinedYear": "AY 2025–2026",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "active",
+      "customStatus": "Coordinating Fun Run route permits"
+    },
+    {
+      "id": "u-enzo",
+      "name": "Niki Zefanya",
+      "email": "niki.zefanya@up.edu.ph",
+      "avatarInitials": "NZ",
+      "role": "dept_president",
+      "roleTitle": "Assistant Vice President for Human Resources",
+      "departmentId": "hr",
+      "batch": "Batch 2027 · BS Business Administration",
+      "joinedYear": "AY 2024–2025",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "active",
+      "customStatus": "Screening applicant masterlist"
+    },
+    {
+      "id": "u-miah",
+      "name": "Miah Aguirre",
+      "email": "miah.aguirre@up.edu.ph",
+      "avatarInitials": "MA",
+      "role": "member",
+      "roleTitle": "Human Resources Member",
+      "departmentId": "hr",
+      "batch": "Batch 2028 · BS Business Administration",
+      "joinedYear": "AY 2025–2026",
+      "isOffboarded": false,
+      "offboardedAt": null,
+      "presenceStatus": "away",
+      "customStatus": "Preparing HR interview rubrics"
+    },
+    {
+      "id": "u-gabriel",
+      "name": "Taylor Swift",
+      "email": "taylor.swift@up.edu.ph",
+      "avatarInitials": "TS",
+      "role": "member",
+      "roleTitle": "Former VP for Marketing (Alumni)",
+      "departmentId": "marketing",
+      "batch": "Batch 2026 · BS Business Administration",
+      "joinedYear": "AY 2023–2024",
+      "isOffboarded": true,
+      "offboardedAt": "2026-06-15",
+      "presenceStatus": "offline"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-summit",
+      "title": "UP Fair 2026",
+      "subtitle": "Annual Music, Advocacy & Campus Festival",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-19",
+      "venue": "UP Diliman Sunken Garden",
+      "departmentId": "operations",
+      "leadId": "u-maya",
+      "status": "Active",
+      "allocatedBudget": 145000,
+      "actualExpenses": 52000
+    },
+    {
+      "id": "ev-fintech",
+      "title": "2026 Career Fair",
+      "subtitle": "Partner Recruitment, Resume Review & Portfolio Clinic",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "venue": "UP Diliman VSB Atrium",
+      "departmentId": "marketing",
+      "leadId": "u-liam",
+      "status": "Planning",
+      "allocatedBudget": 40000,
+      "actualExpenses": 6000
+    },
+    {
+      "id": "ev-hackathon",
+      "title": "Matcha & Ube Fest 2026",
+      "subtitle": "Artisanal Beverage, Food & Merch Pop-Up Fair",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "venue": "UP Diliman Palma Hall Steps",
+      "departmentId": "operations",
+      "leadId": "u-noah",
+      "status": "Active",
+      "allocatedBudget": 75000,
+      "actualExpenses": 31500
+    },
+    {
+      "id": "ev-ga",
+      "title": "IskoStride 2026: Academic Oval Fun Run",
+      "subtitle": "5K & 10K Community Charity Fun Run",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
+      "venue": "UP Diliman Academic Oval",
+      "departmentId": "operations",
+      "leadId": "u-dana",
+      "status": "Planning",
+      "allocatedBudget": 35000,
+      "actualExpenses": 4200
+    },
+    {
+      "id": "ev-bacbacan",
+      "title": "BACBACAN 2026",
+      "subtitle": "Annual Inter-Departmental & Org Sports Fest",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "venue": "UP Diliman CHK Gym & Track Oval",
+      "departmentId": "hr",
+      "leadId": "u-enzo",
+      "status": "Planning",
+      "allocatedBudget": 45000,
+      "actualExpenses": 3500
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t-1",
+      "title": "Finalize MetroPay Platinum MOA countersignature",
+      "eventId": "ev-summit",
+      "departmentId": "marketing",
+      "assigneeId": "u-chloe",
+      "assignedById": "u-liam",
+      "dueDate": "2026-12-03",
+      "status": "In-Progress",
+      "priority": "High",
+      "stagnantDays": 4,
+      "nudgeCount": 1,
+      "lastNudgedAt": "2026-11-30T14:20:00Z",
+      "notes": "Legal reviewed Section 4 indemnity clause; waiting on partner CFO signature."
+    },
+    {
+      "id": "t-2",
+      "title": "Submit UP Fair 2026 catering deposit OR & voucher",
+      "eventId": "ev-summit",
+      "departmentId": "finance",
+      "assigneeId": "u-sofia",
+      "assignedById": "u-marcus",
+      "dueDate": "2026-11-29",
+      "status": "Overdue",
+      "priority": "Urgent",
+      "stagnantDays": 6,
+      "nudgeCount": 2,
+      "lastNudgedAt": "2026-12-01T09:15:00Z",
+      "notes": "Supplier requires official receipt verification before releasing 50% balance."
+    },
+    {
+      "id": "t-3",
+      "title": "Design Keynote Speaker Countdown Pubmat Series (5 slides)",
+      "eventId": "ev-summit",
+      "departmentId": "creatives",
+      "assigneeId": "u-ethan",
+      "assignedById": "u-aria",
+      "dueDate": "2026-12-04",
+      "status": "In-Progress",
+      "priority": "High",
+      "stagnantDays": 3,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Speaker headshots uploaded to Creatives Brand Kit v2.4."
+    },
+    {
+      "id": "t-4",
+      "title": "Confirm Malcolm Theater AV & Wireless Mic Check with UP Diliman IT",
+      "eventId": "ev-summit",
+      "departmentId": "operations",
+      "assigneeId": "u-dana",
+      "assignedById": "u-noah",
+      "dueDate": "2026-12-05",
+      "status": "In-Progress",
+      "priority": "Medium",
+      "stagnantDays": 5,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Need 4 lapel mics and HDMI switcher backup."
+    },
+    {
+      "id": "t-5",
+      "title": "Compile Matcha & Ube Fest 2026 Mentor Briefing Deck & HR Attendance Rubric",
+      "eventId": "ev-hackathon",
+      "departmentId": "hr",
+      "assigneeId": "u-enzo",
+      "assignedById": "u-maya",
+      "dueDate": "2026-12-06",
+      "status": "Completed",
+      "priority": "Medium",
+      "stagnantDays": 0,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Approved by President and shared with 8 judges."
+    },
+    {
+      "id": "t-6",
+      "title": "Send Follow-Up Pitch Deck to Horizon Telecom",
+      "eventId": "ev-fintech",
+      "departmentId": "marketing",
+      "assigneeId": "u-chloe",
+      "assignedById": "u-liam",
+      "dueDate": "2026-12-02",
+      "status": "Overdue",
+      "priority": "High",
+      "stagnantDays": 5,
+      "nudgeCount": 1,
+      "lastNudgedAt": "2026-11-29T16:00:00Z",
+      "notes": "Include updated UP Diliman student reach analytics from AY 2025–2026."
+    },
+    {
+      "id": "t-7",
+      "title": "Audit Matcha & Ube Fest 2026 Food & Swag Liquidation Receipts",
+      "eventId": "ev-hackathon",
+      "departmentId": "finance",
+      "assigneeId": "u-sofia",
+      "assignedById": "u-marcus",
+      "dueDate": "2026-12-15",
+      "status": "In-Progress",
+      "priority": "Medium",
+      "stagnantDays": 1,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "3 receipts pending BIR TIN verification."
+    },
+    {
+      "id": "t-8",
+      "title": "Publish Matcha & Ube Fest 2026 Registration Closing Reel",
+      "eventId": "ev-hackathon",
+      "departmentId": "creatives",
+      "assigneeId": "u-ethan",
+      "assignedById": "u-aria",
+      "dueDate": "2026-12-08",
+      "status": "Completed",
+      "priority": "Low",
+      "stagnantDays": 0,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Posted on IG & TikTok; 4.2k organic views."
+    },
+    {
+      "id": "t-9",
+      "title": "Lock Melchor Hall Overnight Security Clearance",
+      "eventId": "ev-hackathon",
+      "departmentId": "operations",
+      "assigneeId": "u-dana",
+      "assignedById": "u-noah",
+      "dueDate": "2026-12-09",
+      "status": "Completed",
+      "priority": "High",
+      "stagnantDays": 0,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "UP Diliman OSA permit #2026-881 signed."
+    },
+    {
+      "id": "t-10",
+      "title": "Prepare VSB Atrium Booth Floorplan & Power Drops",
+      "eventId": "ev-fintech",
+      "departmentId": "operations",
+      "assigneeId": "u-dana",
+      "assignedById": "u-noah",
+      "dueDate": "2026-12-16",
+      "status": "In-Progress",
+      "priority": "Medium",
+      "stagnantDays": 2,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Waiting on final booth count from Marketing."
+    },
+    {
+      "id": "t-11",
+      "title": "Archive AY 2025–2026 TechBiz MOA & Post-Event Report",
+      "eventId": "ev-summit",
+      "departmentId": "marketing",
+      "assigneeId": "u-gabriel",
+      "assignedById": "u-maya",
+      "dueDate": "2026-05-20",
+      "status": "Completed",
+      "priority": "Medium",
+      "stagnantDays": 0,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Completed prior to Batch 2026 graduation turnover."
+    },
+    {
+      "id": "t-12",
+      "title": "Prepare IskoStride 2026 Attendance & Turnover Packet",
+      "eventId": "ev-ga",
+      "departmentId": "hr",
+      "assigneeId": "u-enzo",
+      "assignedById": "u-maya",
+      "dueDate": "2026-12-20",
+      "status": "In-Progress",
+      "priority": "Medium",
+      "stagnantDays": 2,
+      "nudgeCount": 0,
+      "lastNudgedAt": null,
+      "notes": "Collecting department handover links from all 5 VPs."
+    }
+  ],
+  "partners": [
+    {
+      "id": "p-metropay",
+      "name": "MetroPay FinTech",
+      "industry": "Digital Payments & Banking",
+      "tier": "Platinum",
+      "pipelineStage": "MOA Signing",
+      "currentAmount": 60000,
+      "ownerId": "u-liam",
+      "contactName": "Elena Mercado (Head of Campus Talent)",
+      "contactEmail": "elena.mercado@metropay.example.com",
+      "nextFollowUp": "2026-12-03",
+      "projectIds": [
+        "ev-summit",
+        "ev-fintech"
+      ],
+      "customProject": "",
+      "confidentialMoa": true,
+      "summary": "3-year recurring flagship sponsor for UP Fair 2026 and 2026 Career Fair at UP Diliman.",
+      "history": [
+        {
+          "id": "ph-1",
+          "academicYear": "AY 2026–2027",
+          "date": "2026-11-28",
+          "pocId": "u-chloe",
+          "pocName": "Samantha Carambas",
+          "tier": "Platinum",
+          "amount": 60000,
+          "status": "MOA Signing",
+          "note": "Finalized 2 keynote slots + main booth. MOA sent for CFO countersignature.",
+          "attachment": "MetroPay_Platinum_MOA_AY2627_v2.pdf"
+        },
+        {
+          "id": "ph-2",
+          "academicYear": "AY 2025–2026",
+          "date": "2026-02-14",
+          "pocId": "u-gabriel",
+          "pocName": "Taylor Swift (Alumni)",
+          "tier": "Gold",
+          "amount": 40000,
+          "status": "Fulfilled & Closed",
+          "note": "Delivered 180 resume books and 1 workshop. Requested early Q4 outreach for next AY.",
+          "attachment": "MetroPay_PostEvent_Impact_2026.pdf"
+        },
+        {
+          "id": "ph-3",
+          "academicYear": "AY 2024–2025",
+          "date": "2025-01-19",
+          "pocId": "u-gabriel",
+          "pocName": "Taylor Swift (Alumni)",
+          "tier": "Silver",
+          "amount": 25000,
+          "status": "Fulfilled & Closed",
+          "note": "First-time sponsor. High satisfaction with Matcha & Ube Fest 2026 judging experience.",
+          "attachment": "MetroPay_MOA_AY2425_Signed.pdf"
+        }
+      ]
+    },
+    {
+      "id": "p-nexus",
+      "name": "Nexus Cloud Systems",
+      "industry": "Cloud Infrastructure & AI",
+      "tier": "Gold",
+      "pipelineStage": "Confirmed",
+      "currentAmount": 45000,
+      "ownerId": "u-liam",
+      "contactName": "David Park (Developer Relations)",
+      "contactEmail": "dpark@nexuscloud.example.com",
+      "nextFollowUp": "2026-12-08",
+      "projectIds": [
+        "ev-hackathon"
+      ],
+      "customProject": "",
+      "confidentialMoa": true,
+      "summary": "Providing cash grant plus ₱150k equivalent in student cloud credits for Matcha & Ube Fest 2026.",
+      "history": [
+        {
+          "id": "ph-4",
+          "academicYear": "AY 2026–2027",
+          "date": "2026-11-22",
+          "pocId": "u-liam",
+          "pocName": "Zara Larsson",
+          "tier": "Gold",
+          "amount": 45000,
+          "status": "Confirmed",
+          "note": "Signed MOA received. Finance issued invoice #INV-2026-09.",
+          "attachment": "NexusCloud_MOA_Signed_2026.pdf"
+        },
+        {
+          "id": "ph-5",
+          "academicYear": "AY 2025–2026",
+          "date": "2025-11-10",
+          "pocId": "u-gabriel",
+          "pocName": "Taylor Swift (Alumni)",
+          "tier": "Gold",
+          "amount": 35000,
+          "status": "Fulfilled & Closed",
+          "note": "Sponsored Matcha & Ube Fest 2026 API prize track; hired 3 UP Diliman interns.",
+          "attachment": "NexusCloud_Turnover_Brief_2025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "p-horizon",
+      "name": "Horizon Telecom",
+      "industry": "Telecommunications",
+      "tier": "Gold",
+      "pipelineStage": "Proposal Sent",
+      "currentAmount": 35000,
+      "ownerId": "u-chloe",
+      "contactName": "Clarisse Yu (CSR & Campus Lead)",
+      "contactEmail": "clarisse.yu@horizontel.example.com",
+      "nextFollowUp": "2026-12-02",
+      "projectIds": [
+        "ev-fintech",
+        "ev-summit"
+      ],
+      "customProject": "",
+      "confidentialMoa": true,
+      "summary": "Warm lead for 2026 Career Fair and Summit connectivity partner.",
+      "history": [
+        {
+          "id": "ph-6",
+          "academicYear": "AY 2026–2027",
+          "date": "2026-11-19",
+          "pocId": "u-chloe",
+          "pocName": "Samantha Carambas",
+          "tier": "Gold",
+          "amount": 35000,
+          "status": "Proposal Sent",
+          "note": "Sent Tier-Gold deck. Follow-up call pending audience demographics.",
+          "attachment": "Horizon_PitchDeck_v1.pdf"
+        },
+        {
+          "id": "ph-7",
+          "academicYear": "AY 2024–2025",
+          "date": "2024-10-12",
+          "pocId": "u-gabriel",
+          "pocName": "Taylor Swift (Alumni)",
+          "tier": "In-Kind",
+          "amount": 15000,
+          "status": "Lapsed",
+          "note": "Provided fiber backup for Matcha & Ube Fest 2026; did not renew in 2025 due to budget freeze.",
+          "attachment": "Horizon_InKind_Notes_2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "p-apex",
+      "name": "Apex Ventures PH",
+      "industry": "Venture Capital",
+      "tier": "Silver",
+      "pipelineStage": "Negotiating",
+      "currentAmount": 25000,
+      "ownerId": "u-liam",
+      "contactName": "Rafael Ong (Principal)",
+      "contactEmail": "rafael@apexventures.example.com",
+      "nextFollowUp": "2026-12-05",
+      "projectIds": [
+        "ev-hackathon",
+        "ev-summit"
+      ],
+      "customProject": "",
+      "confidentialMoa": true,
+      "summary": "Interested in judging Matcha & Ube Fest 2026 finale and hosting founder fireside chat.",
+      "history": [
+        {
+          "id": "ph-8",
+          "academicYear": "AY 2026–2027",
+          "date": "2026-11-26",
+          "pocId": "u-liam",
+          "pocName": "Zara Larsson",
+          "tier": "Silver",
+          "amount": 25000,
+          "status": "Negotiating",
+          "note": "Requested exclusivity in VC category for Summit.",
+          "attachment": "Apex_Draft_Terms.pdf"
+        }
+      ]
+    },
+    {
+      "id": "p-veloce",
+      "name": "Veloce Design Studio",
+      "industry": "Product Design Agency",
+      "tier": "Community",
+      "pipelineStage": "Confirmed",
+      "currentAmount": 12000,
+      "ownerId": "u-aria",
+      "contactName": "Mikaela Tan (Design Partner)",
+      "contactEmail": "mika@veloce.example.com",
+      "nextFollowUp": "2026-12-10",
+      "projectIds": [
+
+      ],
+      "customProject": "UI/UX Portfolio Review & Workshop",
+      "confidentialMoa": false,
+      "summary": "Co-hosting UI/UX portfolio review and donating Figma workshop swag.",
+      "history": [
+        {
+          "id": "ph-9",
+          "academicYear": "AY 2026–2027",
+          "date": "2026-11-25",
+          "pocId": "u-aria",
+          "pocName": "Adela Jergova",
+          "tier": "Community",
+          "amount": 12000,
+          "status": "Confirmed",
+          "note": "Co-branding guidelines approved by Creatives.",
+          "attachment": "Veloce_Community_Agreement.pdf"
+        }
+      ]
+    }
+  ],
+  "libraryFolders": [
+    {
+      "id": "lib-marketing",
+      "departmentId": "marketing",
+      "name": "Marketing & Sponsorship Vault",
+      "description": "MOA templates, tiered sponsorship decks, and partner handover briefs.",
+      "restrictedToDept": true
+    },
+    {
+      "id": "lib-finance",
+      "departmentId": "finance",
+      "name": "Finance & Liquidation Archive",
+      "description": "Official receipts, tax forms, reimbursement templates, and audit ledgers.",
+      "restrictedToDept": true
+    },
+    {
+      "id": "lib-creatives",
+      "departmentId": "creatives",
+      "name": "Creatives Brand & Pubmat Hub",
+      "description": "Brand guidelines, Figma master links, font packs, and past pubmat archives.",
+      "restrictedToDept": true
+    },
+    {
+      "id": "lib-operations",
+      "departmentId": "operations",
+      "name": "Operations & Supplier Playbooks",
+      "description": "UP Diliman OSA permit templates, floorplans, supplier contacts, and run-of-show sheets.",
+      "restrictedToDept": true
+    },
+    {
+      "id": "lib-hr",
+      "departmentId": "hr",
+      "name": "Human Resources & Officer Turnover",
+      "description": "Annual HR turnover, recruitment masterlists, interview rubrics, onboarding kits, and officer transition manuals.",
+      "restrictedToDept": true
+    }
+  ],
+  "libraryFiles": [
+    {
+      "id": "f-1",
+      "folderId": "lib-marketing",
+      "departmentId": "marketing",
+      "title": "UP Diliman Standard Sponsorship MOA Template",
+      "fileType": "DOCX / PDF",
+      "category": "MOA Template",
+      "approved": true,
+      "approvedBy": "Zara Larsson",
+      "confidential": true,
+      "currentVersion": "v2.3",
+      "handoverNote": "Updated Clause 7 (Data Privacy) per UP Diliman Legal Office feedback in Oct 2026. Always send PDF copy first before editable DOCX.",
+      "versions": [
+        {
+          "version": "v2.3",
+          "date": "2026-10-18",
+          "author": "Zara Larsson",
+          "note": "Added Data Privacy Act rider & 30-day payment terms."
+        },
+        {
+          "version": "v2.0",
+          "date": "2026-06-05",
+          "author": "Taylor Swift (Alumni)",
+          "note": "AY 2026 turnover revision; standardized Platinum/Gold deliverables."
+        },
+        {
+          "version": "v1.0",
+          "date": "2025-08-12",
+          "author": "Taylor Swift (Alumni)",
+          "note": "Initial legal-vetted MOA template."
+        }
+      ]
+    },
+    {
+      "id": "f-2",
+      "folderId": "lib-marketing",
+      "departmentId": "marketing",
+      "title": "AY 2026–2027 Flagship Sponsorship Primer",
+      "fileType": "PDF",
+      "category": "Pitch Deck",
+      "approved": true,
+      "approvedBy": "Olivia Rodrigo",
+      "confidential": false,
+      "currentVersion": "v3.1",
+      "handoverNote": "Includes verified AY 2025–2026 foot traffic metrics (2,400+ UP Diliman attendees across 4 events).",
+      "versions": [
+        {
+          "version": "v3.1",
+          "date": "2026-11-04",
+          "author": "Samantha Carambas",
+          "note": "Updated UP Fair 2026 speaker preview slide."
+        },
+        {
+          "version": "v3.0",
+          "date": "2026-09-01",
+          "author": "Zara Larsson",
+          "note": "Full rebrand with Creatives v2.4 palette."
+        }
+      ]
+    },
+    {
+      "id": "f-3",
+      "folderId": "lib-finance",
+      "departmentId": "finance",
+      "title": "Master Org Ledger & Budget Allocation Sheet",
+      "fileType": "XLSX",
+      "category": "Treasury Ledger",
+      "approved": true,
+      "approvedBy": "Sabrina Carpenter",
+      "confidential": true,
+      "currentVersion": "v4.2",
+      "handoverNote": "Do not overwrite formula rows 14–42. Reconcile with UP Diliman OSA bank statement every 15th and 30th.",
+      "versions": [
+        {
+          "version": "v4.2",
+          "date": "2026-11-30",
+          "author": "Sabrina Carpenter",
+          "note": "Reconciled Nexus Cloud tranche 1 deposit."
+        },
+        {
+          "version": "v4.0",
+          "date": "2026-07-02",
+          "author": "Bianca Ocampo (Alumni)",
+          "note": "Carry-over balance ₱84,200 verified by outgoing auditor."
+        }
+      ]
+    },
+    {
+      "id": "f-4",
+      "folderId": "lib-finance",
+      "departmentId": "finance",
+      "title": "Student Reimbursement & Petty Cash Claim Form",
+      "fileType": "PDF",
+      "category": "Finance Form",
+      "approved": false,
+      "approvedBy": null,
+      "confidential": true,
+      "currentVersion": "v1.4-draft",
+      "handoverNote": "Pending VP Finance approval to enforce GCash/bank QR receipt uploads.",
+      "versions": [
+        {
+          "version": "v1.4-draft",
+          "date": "2026-11-27",
+          "author": "Elise Logan",
+          "note": "Added mandatory TIN & OR photo checklist."
+        }
+      ]
+    },
+    {
+      "id": "f-5",
+      "folderId": "lib-creatives",
+      "departmentId": "creatives",
+      "title": "UP Diliman Org Visual Identity & Brand Kit 2026",
+      "fileType": "FIG / PDF",
+      "category": "Brand Assets",
+      "approved": true,
+      "approvedBy": "Adela Jergova",
+      "confidential": false,
+      "currentVersion": "v2.4",
+      "handoverNote": "Use Inter + Space Grotesk for decks; keep UP Maroon & White brand ratios intact. Sponsor logos sit on white pill containers.",
+      "versions": [
+        {
+          "version": "v2.4",
+          "date": "2026-10-09",
+          "author": "Adela Jergova",
+          "note": "Added UP Fair 2026 maroon/white social templates."
+        },
+        {
+          "version": "v2.0",
+          "date": "2026-08-18",
+          "author": "Adela Jergova",
+          "note": "Refreshed palette and component grid."
+        }
+      ]
+    },
+    {
+      "id": "f-6",
+      "folderId": "lib-creatives",
+      "departmentId": "creatives",
+      "title": "UP Fair 2026 Speaker Reveal Pubmat Pack",
+      "fileType": "ZIP / PNG",
+      "category": "Pubmats",
+      "approved": false,
+      "approvedBy": null,
+      "confidential": false,
+      "currentVersion": "v1.2-draft",
+      "handoverNote": "Awaiting Creative Director sign-off on Sponsor footer lockup.",
+      "versions": [
+        {
+          "version": "v1.2-draft",
+          "date": "2026-11-29",
+          "author": "Juaima Verdejo",
+          "note": "Adjusted contrast on speaker quote cards."
+        }
+      ]
+    },
+    {
+      "id": "f-7",
+      "folderId": "lib-operations",
+      "departmentId": "operations",
+      "title": "Vetted UP Diliman Suppliers & Catering Directory",
+      "fileType": "CSV / PDF",
+      "category": "Supplier List",
+      "approved": true,
+      "approvedBy": "Olivia Dean",
+      "confidential": false,
+      "currentVersion": "v3.0",
+      "handoverNote": "Area 2 & Katipunan partner caterers give 10% UP student org discount if booked 14 days prior. Avoid AV vendor #4 due to late setup in AY25.",
+      "versions": [
+        {
+          "version": "v3.0",
+          "date": "2026-11-11",
+          "author": "Olivia Dean",
+          "note": "Added Melchor Hall overnight access contacts."
+        },
+        {
+          "version": "v2.2",
+          "date": "2026-03-19",
+          "author": "Rhyxczy Inocencio",
+          "note": "Updated sound system rental rates."
+        }
+      ]
+    },
+    {
+      "id": "f-8",
+      "folderId": "lib-hr",
+      "departmentId": "hr",
+      "title": "AY 2025–2026 Annual HR Turnover & Post-Event Compendium",
+      "fileType": "PDF",
+      "category": "Turnover Report",
+      "approved": true,
+      "approvedBy": "Niki Zefanya",
+      "confidential": true,
+      "currentVersion": "v1.0",
+      "handoverNote": "Essential reading for all incoming UP Diliman officers: documents lessons learned, sponsor pitfalls, and OSA permit lead times.",
+      "versions": [
+        {
+          "version": "v1.0",
+          "date": "2026-06-20",
+          "author": "Niki Zefanya",
+          "note": "Compiled final handover reports from all 5 departments."
+        }
+      ]
+    },
+    {
+      "id": "f-9",
+      "folderId": "lib-hr",
+      "departmentId": "hr",
+      "title": "AY 2026–2027 Applicant Masterlist & Screening Tracker",
+      "fileType": "XLSX / PDF",
+      "category": "Recruitment Tracker",
+      "approved": true,
+      "approvedBy": "Niki Zefanya",
+      "confidential": true,
+      "currentVersion": "v1.4",
+      "handoverNote": "Contains applicant contact details, department preferences, and screening scores. Strictly restricted to HR and President.",
+      "versions": [
+        {
+          "version": "v1.4",
+          "date": "2026-11-28",
+          "author": "Niki Zefanya",
+          "note": "Updated Batch 2 applicant interview slots and status."
+        }
+      ]
+    },
+    {
+      "id": "f-10",
+      "folderId": "lib-hr",
+      "departmentId": "hr",
+      "title": "Interview Rubrics & Deliberation Notes",
+      "fileType": "DOCX / PDF",
+      "category": "Interview Evaluation",
+      "approved": true,
+      "approvedBy": "Niki Zefanya",
+      "confidential": true,
+      "currentVersion": "v2.0",
+      "handoverNote": "Standardized interview scoring guide and panelist deliberation notes. Do not share outside HR.",
+      "versions": [
+        {
+          "version": "v2.0",
+          "date": "2026-11-15",
+          "author": "Niki Zefanya",
+          "note": "Refreshed culture-fit and committee placement rubric."
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-1",
+      "date": "2026-11-28",
+      "departmentId": "operations",
+      "eventId": "ev-summit",
+      "description": "Malcolm Theater Lighting & LED Wall Deposit (50%)",
+      "category": "AV & Staging",
+      "amount": 48000,
+      "status": "Liquidated",
+      "submittedById": "u-noah",
+      "receiptRef": "OR-99214"
+    },
+    {
+      "id": "exp-2",
+      "date": "2026-11-26",
+      "departmentId": "operations",
+      "eventId": "ev-summit",
+      "description": "VIP & Speaker Catering Downpayment",
+      "category": "Food & Hospitality",
+      "amount": 36500,
+      "status": "Pending Liquidation",
+      "submittedById": "u-dana",
+      "receiptRef": "INV-4410"
+    },
+    {
+      "id": "exp-3",
+      "date": "2026-11-24",
+      "departmentId": "creatives",
+      "eventId": "ev-summit",
+      "description": "Lanyards, ID Badges & Stage Backdrop Printing",
+      "category": "Print & Merch",
+      "amount": 24000,
+      "status": "Pending Reimbursement",
+      "submittedById": "u-aria",
+      "receiptRef": "OR-77120"
+    },
+    {
+      "id": "exp-4",
+      "date": "2026-11-20",
+      "departmentId": "operations",
+      "eventId": "ev-hackathon",
+      "description": "Matcha & Ube Fest 2026 Midnight Meals & Coffee Bar (30 Teams)",
+      "category": "Food & Hospitality",
+      "amount": 31200,
+      "status": "Liquidated",
+      "submittedById": "u-dana",
+      "receiptRef": "OR-66201"
+    },
+    {
+      "id": "exp-5",
+      "date": "2026-11-18",
+      "departmentId": "finance",
+      "eventId": "ev-hackathon",
+      "description": "Matcha & Ube Fest 2026 Cash Prize Escrow Allocation",
+      "category": "Prizes & Grants",
+      "amount": 20000,
+      "status": "Liquidated",
+      "submittedById": "u-marcus",
+      "receiptRef": "ESC-2026-11"
+    },
+    {
+      "id": "exp-6",
+      "date": "2026-11-29",
+      "departmentId": "marketing",
+      "eventId": "ev-fintech",
+      "description": "Sponsor Token Plaques & Courier Dispatch",
+      "category": "Partner Relations",
+      "amount": 14500,
+      "status": "Pending Reimbursement",
+      "submittedById": "u-chloe",
+      "receiptRef": "OR-55091"
+    },
+    {
+      "id": "exp-7",
+      "date": "2026-11-25",
+      "departmentId": "hr",
+      "eventId": "ev-ga",
+      "description": "Turnover Binder Printing & HR Archive Storage",
+      "category": "Human Resources",
+      "amount": 4200,
+      "status": "Liquidated",
+      "submittedById": "u-enzo",
+      "receiptRef": "OR-31008"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n-1",
+      "recipientId": "u-sofia",
+      "type": "nudge",
+      "title": "Follow-Up Nudge from Sabrina Carpenter",
+      "message": "Task \"Submit UP Fair 2026 catering deposit OR & voucher\" is overdue by 2 days. Please upload verified OR today.",
+      "createdAt": "2026-12-01T09:15:00Z",
+      "read": false
+    },
+    {
+      "id": "n-2",
+      "recipientId": "u-chloe",
+      "type": "nudge",
+      "title": "Follow-Up Nudge from Zara Larsson",
+      "message": "Please follow up with MetroPay CFO office on Platinum MOA countersignature before Dec 3.",
+      "createdAt": "2026-11-30T14:20:00Z",
+      "read": false
+    },
+    {
+      "id": "n-3",
+      "recipientId": "u-maya",
+      "type": "access_request",
+      "title": "Access Request: Finance Master Ledger",
+      "message": "Rhyxczy Inocencio (Operations) requested temporary view access to \"Master Org Ledger & Budget Allocation Sheet\".",
+      "createdAt": "2026-11-30T18:45:00Z",
+      "read": false
+    }
+  ],
+  "accessRequests": [
+    {
+      "id": "ar-1",
+      "requesterId": "u-dana",
+      "resourceType": "library_file",
+      "resourceId": "f-3",
+      "resourceName": "Master Org Ledger & Budget Allocation Sheet",
+      "targetDepartmentId": "finance",
+      "reason": "Need to confirm remaining Operations AV budget cap before signing backup generator quote.",
+      "status": "Pending",
+      "createdAt": "2026-11-30T18:45:00Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "al-1",
+      "timestamp": "2026-12-01T09:15:00Z",
+      "actorName": "Sabrina Carpenter",
+      "action": "Sent Follow-Up Nudge",
+      "target": "Elise Logan · Catering Deposit OR",
+      "category": "Task"
+    },
+    {
+      "id": "al-2",
+      "timestamp": "2026-11-28T16:30:00Z",
+      "actorName": "Zara Larsson",
+      "action": "Updated Partner Timeline",
+      "target": "MetroPay FinTech (MOA Signing)",
+      "category": "CRM"
+    },
+    {
+      "id": "al-3",
+      "timestamp": "2026-06-15T12:00:00Z",
+      "actorName": "Olivia Rodrigo",
+      "action": "Offboarded Alumni Account",
+      "target": "Taylor Swift (Preserved 14 historical logs)",
+      "category": "RBAC"
+    },
+    {
+      "id": "al-4",
+      "timestamp": "2026-06-15T12:02:00Z",
+      "actorName": "Olivia Rodrigo",
+      "action": "Offboarded Alumni Account",
+      "target": "Bianca Ocampo (Preserved 9 financial logs)",
+      "category": "RBAC"
+    }
+  ],
+  "driveFolders": [
+    {
+      "id": "df-org-shared",
+      "name": "UP Diliman Org Workspace (Shared)",
+      "parentId": null,
+      "departmentId": "hr",
+      "ownerId": "u-maya",
+      "permissions": [
+        {
+          "targetType": "org",
+          "targetId": "all",
+          "level": "view"
+        },
+        {
+          "targetType": "role",
+          "targetId": "dept_president",
+          "level": "edit"
+        }
+      ],
+      "starredBy": [
+        "u-maya"
+      ],
+      "trashed": false,
+      "createdAt": "2026-09-01T08:00:00Z",
+      "updatedAt": "2026-11-28T10:00:00Z"
+    },
+    {
+      "id": "df-mktg",
+      "name": "Marketing & Sponsorships",
+      "parentId": null,
+      "departmentId": "marketing",
+      "ownerId": "u-liam",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "marketing",
+          "level": "edit"
+        }
+      ],
+      "starredBy": [
+        "u-liam",
+        "u-chloe"
+      ],
+      "trashed": false,
+      "createdAt": "2026-09-02T09:00:00Z",
+      "updatedAt": "2026-11-30T15:00:00Z"
+    },
+    {
+      "id": "df-fin",
+      "name": "Finance Treasury & Audits",
+      "parentId": null,
+      "departmentId": "finance",
+      "ownerId": "u-marcus",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "finance",
+          "level": "edit"
+        }
+      ],
+      "starredBy": [
+        "u-marcus"
+      ],
+      "trashed": false,
+      "createdAt": "2026-09-03T09:00:00Z",
+      "updatedAt": "2026-11-29T11:00:00Z"
+    },
+    {
+      "id": "df-ops",
+      "name": "Operations & Event Runbooks",
+      "parentId": null,
+      "departmentId": "operations",
+      "ownerId": "u-noah",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "operations",
+          "level": "edit"
+        },
+        {
+          "targetType": "department",
+          "targetId": "creatives",
+          "level": "comment"
+        }
+      ],
+      "starredBy": [
+
+      ],
+      "trashed": false,
+      "createdAt": "2026-09-04T09:00:00Z",
+      "updatedAt": "2026-11-27T14:00:00Z"
+    },
+    {
+      "id": "df-creat",
+      "name": "Creatives Brand & Pubmats",
+      "parentId": null,
+      "departmentId": "creatives",
+      "ownerId": "u-aria",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "creatives",
+          "level": "edit"
+        },
+        {
+          "targetType": "department",
+          "targetId": "marketing",
+          "level": "view"
+        }
+      ],
+      "starredBy": [
+
+      ],
+      "trashed": false,
+      "createdAt": "2026-09-05T09:00:00Z",
+      "updatedAt": "2026-11-26T16:00:00Z"
+    }
+  ],
+  "driveFiles": [
+    {
+      "id": "dfile-doc-1",
+      "name": "UP Fair 2026 Master Brief.doc",
+      "kind": "doc",
+      "mimeType": "application/vnd.iskorg.doc",
+      "sizeBytes": 18420,
+      "storageKey": null,
+      "folderId": "df-org-shared",
+      "departmentId": "hr",
+      "ownerId": "u-maya",
+      "permissions": [
+        {
+          "targetType": "org",
+          "targetId": "all",
+          "level": "comment"
+        }
+      ],
+      "starredBy": [
+        "u-maya",
+        "u-chloe"
+      ],
+      "trashed": false,
+      "createdAt": "2026-11-10T08:00:00Z",
+      "updatedAt": "2026-12-01T10:30:00Z"
+    },
+    {
+      "id": "dfile-sheet-1",
+      "name": "TechBiz Budget & Liquidation Tracker.sheet",
+      "kind": "sheet",
+      "mimeType": "application/vnd.iskorg.sheet",
+      "sizeBytes": 24100,
+      "storageKey": null,
+      "folderId": "df-fin",
+      "departmentId": "finance",
+      "ownerId": "u-marcus",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "finance",
+          "level": "edit"
+        }
+      ],
+      "starredBy": [
+        "u-marcus"
+      ],
+      "trashed": false,
+      "createdAt": "2026-11-12T09:15:00Z",
+      "updatedAt": "2026-11-30T17:20:00Z"
+    },
+    {
+      "id": "dfile-slide-1",
+      "name": "UP Diliman Sponsorship Pitch Deck AY26-27.slide",
+      "kind": "slide",
+      "mimeType": "application/vnd.iskorg.slide",
+      "sizeBytes": 42800,
+      "storageKey": null,
+      "folderId": "df-mktg",
+      "departmentId": "marketing",
+      "ownerId": "u-liam",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "marketing",
+          "level": "edit"
+        },
+        {
+          "targetType": "user",
+          "targetId": "u-aria",
+          "level": "comment"
+        }
+      ],
+      "starredBy": [
+        "u-liam"
+      ],
+      "trashed": false,
+      "createdAt": "2026-11-15T11:00:00Z",
+      "updatedAt": "2026-11-29T13:45:00Z"
+    },
+    {
+      "id": "dfile-up-1",
+      "name": "MetroPay_Platinum_MOA_Draft.pdf",
+      "kind": "upload",
+      "mimeType": "application/pdf",
+      "sizeBytes": 318400,
+      "storageKey": null,
+      "folderId": "df-mktg",
+      "departmentId": "marketing",
+      "ownerId": "u-chloe",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "marketing",
+          "level": "edit"
+        },
+        {
+          "targetType": "department",
+          "targetId": "finance",
+          "level": "view"
+        }
+      ],
+      "starredBy": [
+
+      ],
+      "trashed": false,
+      "createdAt": "2026-11-25T14:10:00Z",
+      "updatedAt": "2026-11-28T16:00:00Z"
+    },
+    {
+      "id": "dfile-up-2",
+      "name": "Malcolm_Theater_Stage_Floorplan.png",
+      "kind": "upload",
+      "mimeType": "image/png",
+      "sizeBytes": 842100,
+      "storageKey": null,
+      "folderId": "df-ops",
+      "departmentId": "operations",
+      "ownerId": "u-dana",
+      "permissions": [
+        {
+          "targetType": "department",
+          "targetId": "operations",
+          "level": "edit"
+        }
+      ],
+      "starredBy": [
+
+      ],
+      "trashed": false,
+      "createdAt": "2026-11-21T10:00:00Z",
+      "updatedAt": "2026-11-21T10:00:00Z"
+    },
+    {
+      "id": "dfile-doc-2",
+      "name": "Officer Onboarding Handbook AY26-27.doc",
+      "kind": "doc",
+      "mimeType": "application/vnd.iskorg.doc",
+      "sizeBytes": 14200,
+      "storageKey": null,
+      "folderId": null,
+      "departmentId": "hr",
+      "ownerId": "u-enzo",
+      "permissions": [
+        {
+          "targetType": "org",
+          "targetId": "all",
+          "level": "view"
+        }
+      ],
+      "starredBy": [
+        "u-enzo"
+      ],
+      "trashed": false,
+      "createdAt": "2026-10-05T08:00:00Z",
+      "updatedAt": "2026-11-20T09:00:00Z"
+    }
+  ],
+  "chatChannels": [
+    {
+      "id": "ch-general",
+      "kind": "channel",
+      "name": "general-org",
+      "departmentId": null,
+      "memberIds": [
+        "u-maya",
+        "u-liam",
+        "u-chloe",
+        "u-marcus",
+        "u-sofia",
+        "u-aria",
+        "u-ethan",
+        "u-noah",
+        "u-dana",
+        "u-enzo"
+      ],
+      "createdById": "u-maya",
+      "createdAt": "2026-09-01T08:00:00Z"
+    },
+    {
+      "id": "ch-execom",
+      "kind": "channel",
+      "name": "leadership-council",
+      "departmentId": null,
+      "memberIds": [
+        "u-maya",
+        "u-liam",
+        "u-marcus",
+        "u-aria",
+        "u-noah",
+        "u-enzo"
+      ],
+      "createdById": "u-maya",
+      "createdAt": "2026-09-01T08:05:00Z"
+    },
+    {
+      "id": "ch-marketing",
+      "kind": "channel",
+      "name": "marketing-partnerships",
+      "departmentId": "marketing",
+      "memberIds": [
+        "u-maya",
+        "u-liam",
+        "u-chloe"
+      ],
+      "createdById": "u-liam",
+      "createdAt": "2026-09-02T09:00:00Z"
+    },
+    {
+      "id": "ch-finance",
+      "kind": "channel",
+      "name": "finance-treasury",
+      "departmentId": "finance",
+      "memberIds": [
+        "u-maya",
+        "u-marcus",
+        "u-sofia"
+      ],
+      "createdById": "u-marcus",
+      "createdAt": "2026-09-02T09:10:00Z"
+    },
+    {
+      "id": "ch-operations",
+      "kind": "channel",
+      "name": "operations-events",
+      "departmentId": "operations",
+      "memberIds": [
+        "u-maya",
+        "u-noah",
+        "u-dana"
+      ],
+      "createdById": "u-noah",
+      "createdAt": "2026-09-02T09:20:00Z"
+    },
+    {
+      "id": "ch-creatives",
+      "kind": "channel",
+      "name": "creatives-studio",
+      "departmentId": "creatives",
+      "memberIds": [
+        "u-maya",
+        "u-aria",
+        "u-ethan"
+      ],
+      "createdById": "u-aria",
+      "createdAt": "2026-09-02T09:30:00Z"
+    },
+    {
+      "id": "ch-hr",
+      "kind": "channel",
+      "name": "hr-turnover",
+      "departmentId": "hr",
+      "memberIds": [
+        "u-maya",
+        "u-enzo"
+      ],
+      "createdById": "u-enzo",
+      "createdAt": "2026-09-02T09:40:00Z"
+    },
+    {
+      "id": "ch-dm-maya-liam",
+      "kind": "dm",
+      "name": "Maya & Liam",
+      "departmentId": null,
+      "memberIds": [
+        "u-liam",
+        "u-maya"
+      ],
+      "createdById": "u-maya",
+      "createdAt": "2026-11-28T10:00:00Z"
+    }
+  ],
+  "chatMessages": [
+    {
+      "id": "cmsg-1",
+      "channelId": "ch-general",
+      "senderId": "u-maya",
+      "body": "Welcome to UP Diliman AY 2026–2027! Please review the UP Fair 2026 Master Brief before Friday's alignment.",
+      "mentions": [
+
+      ],
+      "attachmentFileIds": [
+        "dfile-doc-1"
+      ],
+      "meetRoomId": null,
+      "createdAt": "2026-12-01T08:30:00Z"
+    },
+    {
+      "id": "cmsg-2",
+      "channelId": "ch-general",
+      "senderId": "u-noah",
+      "body": "@Adela Jergova Malcolm Theater stage dimensions are uploaded to Operations Drive for the backdrop layout!",
+      "mentions": [
+        "u-aria"
+      ],
+      "attachmentFileIds": [
+        "dfile-up-2"
+      ],
+      "meetRoomId": null,
+      "createdAt": "2026-12-01T09:10:00Z"
+    },
+    {
+      "id": "cmsg-3",
+      "channelId": "ch-marketing",
+      "senderId": "u-liam",
+      "body": "@Samantha Carambas please send the latest MetroPay MOA draft for CFO countersignature today.",
+      "mentions": [
+        "u-chloe"
+      ],
+      "attachmentFileIds": [
+        "dfile-up-1"
+      ],
+      "meetRoomId": null,
+      "createdAt": "2026-12-01T10:15:00Z"
+    },
+    {
+      "id": "cmsg-4",
+      "channelId": "ch-dm-maya-liam",
+      "senderId": "u-liam",
+      "body": "Updated the UP Diliman Sponsorship Pitch Deck slides for MetroPay and Apex Ventures.",
+      "mentions": [
+        "u-maya"
+      ],
+      "attachmentFileIds": [
+        "dfile-slide-1"
+      ],
+      "meetRoomId": null,
+      "createdAt": "2026-12-01T11:00:00Z"
+    }
+  ],
+  "chatReadState": {
+    "ch-general:u-maya": "2026-12-01T09:00:00Z",
+    "ch-marketing:u-liam": "2026-12-01T10:15:00Z",
+    "ch-dm-maya-liam:u-liam": "2026-12-01T11:00:00Z"
+  },
+  "docContents": {
+    "dfile-doc-1": {
+      "fileId": "dfile-doc-1",
+      "delta": {
+        "ops": [
+          {
+            "insert": "UP Fair 2026 — Master Brief"
+          },
+          {
+            "insert": "\n",
+            "attributes": {
+              "header": 1
+            }
+          },
+          {
+            "insert": "Event Overview",
+            "attributes": {
+              "bold": true
+            }
+          },
+          {
+            "insert": "\nDates: December 18–19, 2026 · Venue: UP Diliman Malcolm Theater\n"
+          },
+          {
+            "insert": "Expected Attendees: 600+ UP Diliman students, 12 industry speakers, 8 partner booths.\n\n"
+          },
+          {
+            "insert": "Departmental Action Items",
+            "attributes": {
+              "bold": true
+            }
+          },
+          {
+            "insert": "\nMarketing: Finalize MetroPay Platinum MOA & Horizon Telecom pitch."
+          },
+          {
+            "insert": "\n",
+            "attributes": {
+              "list": "bullet"
+            }
+          },
+          {
+            "insert": "Operations: Lock Malcolm Theater AV, lapel mics, and catering deposit."
+          },
+          {
+            "insert": "\n",
+            "attributes": {
+              "list": "bullet"
+            }
+          },
+          {
+            "insert": "Creatives: Ship Keynote Countdown 5-slide pubmat series."
+          },
+          {
+            "insert": "\n",
+            "attributes": {
+              "list": "bullet"
+            }
+          }
+        ]
+      },
+      "plainText": "UP Fair 2026 — Master Brief Event Overview Dates: December 18–19, 2026 Venue: UP Diliman Malcolm Theater",
+      "updatedById": "u-maya",
+      "updatedByName": "Olivia Rodrigo",
+      "updatedAt": "2026-12-01T10:30:00Z",
+      "revisions": [
+        {
+          "id": "rev-1",
+          "author": "Olivia Rodrigo",
+          "at": "2026-12-01T10:30:00Z",
+          "note": "Updated speaker and venue logistics."
+        }
+      ]
+    },
+    "dfile-doc-2": {
+      "fileId": "dfile-doc-2",
+      "delta": {
+        "ops": [
+          {
+            "insert": "UP Diliman Officer Onboarding Handbook AY 2026–2027"
+          },
+          {
+            "insert": "\n",
+            "attributes": {
+              "header": 1
+            }
+          },
+          {
+            "insert": "Welcome incoming officers! All department templates, MOAs, and liquidation sheets live in IskOrg Drive.\n\n"
+          },
+          {
+            "insert": "Turnover Checklist",
+            "attributes": {
+              "bold": true
+            }
+          },
+          {
+            "insert": "\nVerify your assigned Department in Member Profile."
+          },
+          {
+            "insert": "\n",
+            "attributes": {
+              "list": "ordered"
+            }
+          },
+          {
+            "insert": "Review your department's Shared Library and Drive folder."
+          },
+          {
+            "insert": "\n",
+            "attributes": {
+              "list": "ordered"
+            }
+          },
+          {
+            "insert": "Confirm graduating alumni accounts are offboarded in Admin Controls."
+          },
+          {
+            "insert": "\n",
+            "attributes": {
+              "list": "ordered"
+            }
+          }
+        ]
+      },
+      "plainText": "UP Diliman Officer Onboarding Handbook AY 2026–2027 Welcome incoming officers! Turnover Checklist",
+      "updatedById": "u-enzo",
+      "updatedByName": "Niki Zefanya",
+      "updatedAt": "2026-11-20T09:00:00Z",
+      "revisions": [
+        {
+          "id": "rev-2",
+          "author": "Niki Zefanya",
+          "at": "2026-11-20T09:00:00Z",
+          "note": "Published AY 2026–2027 onboarding checklist."
+        }
+      ]
+    }
+  },
+  "mailMessages": [
+    {
+      "id": "mail-1",
+      "threadId": "thr-1",
+      "fromId": "u-liam",
+      "toIds": [
+        "u-maya",
+        "u-marcus"
+      ],
+      "ccIds": [
+        "u-chloe"
+      ],
+      "subject": "MetroPay Platinum MOA Ready for President Review",
+      "body": "Hi Maya and Marcus,\n\nAttached is the updated MetroPay Platinum MOA draft from Drive. Legal has cleared Section 4 and CFO countersignature is scheduled for Dec 3.\n\nBest,\nZara Larsson",
+      "attachmentFileIds": [
+        "dfile-up-1"
+      ],
+      "inReplyToId": null,
+      "isDraft": false,
+      "createdAt": "2026-12-01T08:15:00Z",
+      "updatedAt": "2026-12-01T08:15:00Z"
+    },
+    {
+      "id": "mail-2",
+      "threadId": "thr-2",
+      "fromId": "u-noah",
+      "toIds": [
+        "u-maya",
+        "u-aria"
+      ],
+      "ccIds": [
+        "u-dana"
+      ],
+      "subject": "Malcolm Theater Stage Dimensions & Tech Check",
+      "body": "Hello team,\n\nSharing the Malcolm Theater stage floorplan from Operations Drive so Creatives can finalize the LED wall backdrop dimensions before Dec 5.\n\nThanks,\nOlivia Dean",
+      "attachmentFileIds": [
+        "dfile-up-2"
+      ],
+      "inReplyToId": null,
+      "isDraft": false,
+      "createdAt": "2026-12-01T09:40:00Z",
+      "updatedAt": "2026-12-01T09:40:00Z"
+    },
+    {
+      "id": "mail-3",
+      "threadId": "thr-3",
+      "fromId": "u-maya",
+      "toIds": [
+        "u-enzo"
+      ],
+      "ccIds": [
+
+      ],
+      "subject": "IskoStride 2026 Agenda Draft",
+      "body": "Hi Enzo,\n\nLet's include the AY 2026-2027 Officer Onboarding Handbook link in the GA packet.\n\n- Maya",
+      "attachmentFileIds": [
+        "dfile-doc-2"
+      ],
+      "inReplyToId": null,
+      "isDraft": true,
+      "createdAt": "2026-12-01T11:20:00Z",
+      "updatedAt": "2026-12-01T11:20:00Z"
+    }
+  ],
+  "mailStates": {
+    "mail-1:u-liam": {
+      "folder": "sent",
+      "read": true
+    },
+    "mail-1:u-maya": {
+      "folder": "inbox",
+      "read": false
+    },
+    "mail-1:u-marcus": {
+      "folder": "inbox",
+      "read": false
+    },
+    "mail-1:u-chloe": {
+      "folder": "inbox",
+      "read": true
+    },
+    "mail-2:u-noah": {
+      "folder": "sent",
+      "read": true
+    },
+    "mail-2:u-maya": {
+      "folder": "inbox",
+      "read": true
+    },
+    "mail-2:u-aria": {
+      "folder": "inbox",
+      "read": false
+    },
+    "mail-2:u-dana": {
+      "folder": "inbox",
+      "read": true
+    },
+    "mail-3:u-maya": {
+      "folder": "drafts",
+      "read": true
+    }
+  },
+  "meetRooms": [
+    {
+      "id": "meet-summit",
+      "code": "upd-summit27",
+      "title": "UP Fair 2026 — Leadership Sync",
+      "hostId": "u-maya",
+      "channelId": "ch-general",
+      "eventId": "ev-summit",
+      "invitedIds": [
+        "u-maya",
+        "u-liam",
+        "u-marcus",
+        "u-aria",
+        "u-noah",
+        "u-enzo"
+      ],
+      "participantIds": [
+        "u-maya",
+        "u-noah"
+      ],
+      "orgOpen": true,
+      "jitsiRoomName": "IskOrg-UPDiliman-upd-summit27",
+      "status": "active",
+      "messages": [
+        {
+          "id": "mm-1",
+          "senderId": "u-maya",
+          "senderName": "Olivia Rodrigo",
+          "body": "Welcome everyone! Let's review Malcolm Theater AV and MetroPay MOA status.",
+          "createdAt": "2026-12-01T14:00:00Z"
+        }
+      ],
+      "createdAt": "2026-12-01T14:00:00Z",
+      "endedAt": null
+    },
+    {
+      "id": "meet-mktg",
+      "code": "upd-mktg01",
+      "title": "Marketing Sponsorship Pipeline Check-In",
+      "hostId": "u-liam",
+      "channelId": "ch-marketing",
+      "eventId": null,
+      "invitedIds": [
+        "u-liam",
+        "u-chloe",
+        "u-maya"
+      ],
+      "participantIds": [
+        "u-liam"
+      ],
+      "orgOpen": false,
+      "jitsiRoomName": "IskOrg-UPDiliman-upd-mktg01",
+      "status": "active",
+      "messages": [
+        {
+          "id": "mm-2",
+          "senderId": "u-liam",
+          "senderName": "Zara Larsson",
+          "body": "Join here when ready to walk through Horizon Telecom deck.",
+          "createdAt": "2026-12-01T15:00:00Z"
+        }
+      ],
+      "createdAt": "2026-12-01T15:00:00Z",
+      "endedAt": null
+    }
+  ],
+  "sheetWorkbooks": {
+    "dfile-sheet-1": {
+      "fileId": "dfile-sheet-1",
+      "activeSheetIndex": 0,
+      "updatedById": "u-marcus",
+      "updatedByName": "Sabrina Carpenter",
+      "updatedAt": "2026-11-30T17:20:00Z",
+      "sheets": [
+        {
+          "name": "TechBiz Budget",
+          "rows": 20,
+          "cols": 8,
+          "cells": {
+            "A1": {
+              "raw": "Line Item",
+              "format": {
+                "bold": true,
+                "bg": "#fdf2f2",
+                "color": "#7b1113"
+              }
+            },
+            "B1": {
+              "raw": "Allocated",
+              "format": {
+                "bold": true,
+                "bg": "#fdf2f2",
+                "color": "#7b1113",
+                "align": "right"
+              }
+            },
+            "C1": {
+              "raw": "Actual",
+              "format": {
+                "bold": true,
+                "bg": "#fdf2f2",
+                "color": "#7b1113",
+                "align": "right"
+              }
+            },
+            "D1": {
+              "raw": "Status",
+              "format": {
+                "bold": true,
+                "bg": "#fdf2f2",
+                "color": "#7b1113"
+              }
+            },
+            "A2": {
+              "raw": "Malcolm Theater AV & LED",
+              "format": {
+              }
+            },
+            "B2": {
+              "raw": "55000",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "C2": {
+              "raw": "48000",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "D2": {
+              "raw": "=IF(C2>B2,\"Over\",\"Within\")",
+              "format": {
+                "bold": true
+              }
+            },
+            "A3": {
+              "raw": "VIP & Speaker Catering",
+              "format": {
+              }
+            },
+            "B3": {
+              "raw": "40000",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "C3": {
+              "raw": "36500",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "D3": {
+              "raw": "=IF(C3>B3,\"Over\",\"Within\")",
+              "format": {
+                "bold": true
+              }
+            },
+            "A4": {
+              "raw": "Print, Lanyards & Badges",
+              "format": {
+              }
+            },
+            "B4": {
+              "raw": "20000",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "C4": {
+              "raw": "24000",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "D4": {
+              "raw": "=IF(C4>B4,\"Over\",\"Within\")",
+              "format": {
+                "bold": true,
+                "color": "#b91c1c"
+              }
+            },
+            "A5": {
+              "raw": "Contingency Reserve",
+              "format": {
+              }
+            },
+            "B5": {
+              "raw": "30000",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "C5": {
+              "raw": "0",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "D5": {
+              "raw": "=IF(C5>B5,\"Over\",\"Within\")",
+              "format": {
+                "bold": true
+              }
+            },
+            "A6": {
+              "raw": "Total Budget",
+              "format": {
+                "bold": true,
+                "bg": "#f7f3f3"
+              }
+            },
+            "B6": {
+              "raw": "=SUM(B2:B5)",
+              "format": {
+                "bold": true,
+                "bg": "#f7f3f3",
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "C6": {
+              "raw": "=SUM(C2:C5)",
+              "format": {
+                "bold": true,
+                "bg": "#f7f3f3",
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "D6": {
+              "raw": "=IF(C6>B6,\"Over\",\"Within\")",
+              "format": {
+                "bold": true,
+                "bg": "#f7f3f3"
+              }
+            },
+            "A7": {
+              "raw": "Average Item",
+              "format": {
+                "italic": true
+              }
+            },
+            "B7": {
+              "raw": "=AVERAGE(B2:B5)",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "C7": {
+              "raw": "=AVERAGE(C2:C5)",
+              "format": {
+                "align": "right",
+                "numFmt": "currency"
+              }
+            },
+            "A8": {
+              "raw": "Item Count",
+              "format": {
+                "italic": true
+              }
+            },
+            "B8": {
+              "raw": "=COUNT(B2:B5)",
+              "format": {
+                "align": "right"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "slideDecks": {
+    "dfile-slide-1": {
+      "fileId": "dfile-slide-1",
+      "theme": "up-maroon",
+      "updatedById": "u-liam",
+      "updatedByName": "Zara Larsson",
+      "updatedAt": "2026-11-29T13:45:00Z",
+      "slides": [
+        {
+          "id": "sl-1",
+          "title": "Sponsorship Pitch Cover",
+          "notes": "Introduce Association of Business Administration Majors (ABAM) flagship summit.",
+          "elements": [
+            {
+              "id": "el-1",
+              "type": "shape",
+              "shapeKind": "badge",
+              "x": 60,
+              "y": 54,
+              "w": 250,
+              "h": 36,
+              "text": "UP DILIMAN · AY 2026–2027",
+              "bg": "#7b1113",
+              "color": "#ffffff",
+              "fontSize": 13,
+              "bold": true
+            },
+            {
+              "id": "el-2",
+              "type": "text",
+              "x": 60,
+              "y": 116,
+              "w": 660,
+              "h": 88,
+              "text": "UP Diliman Sponsorship Pitch Deck",
+              "fontSize": 36,
+              "bold": true,
+              "color": "#1a1111",
+              "bg": "transparent"
+            },
+            {
+              "id": "el-3",
+              "type": "text",
+              "x": 60,
+              "y": 216,
+              "w": 600,
+              "h": 54,
+              "text": "Partner with 2,400+ student builders, founders & analysts across UP Fair 2026 & Diliman Matcha & Ube Fest 2026.",
+              "fontSize": 17,
+              "bold": false,
+              "color": "#534242",
+              "bg": "transparent"
+            }
+          ]
+        },
+        {
+          "id": "sl-2",
+          "title": "Sponsorship Tiers",
+          "notes": "Walk through Platinum vs Gold vs Silver deliverables.",
+          "elements": [
+            {
+              "id": "el-4",
+              "type": "text",
+              "x": 60,
+              "y": 46,
+              "w": 520,
+              "h": 50,
+              "text": "Partnership Tiers & Benefits",
+              "fontSize": 28,
+              "bold": true,
+              "color": "#7b1113",
+              "bg": "transparent"
+            },
+            {
+              "id": "el-5",
+              "type": "shape",
+              "shapeKind": "rect",
+              "x": 60,
+              "y": 120,
+              "w": 205,
+              "h": 190,
+              "text": "PLATINUM · ₱60,000\n2 Keynote Slots\nMain Atrium Booth\nResume Book",
+              "bg": "#7b1113",
+              "color": "#ffffff",
+              "fontSize": 15,
+              "bold": true
+            },
+            {
+              "id": "el-6",
+              "type": "shape",
+              "shapeKind": "rect",
+              "x": 285,
+              "y": 120,
+              "w": 205,
+              "h": 190,
+              "text": "GOLD · ₱45,000\nWorkshop Track\nPartner Booth\nSocial Spotlight",
+              "bg": "#fdf2f2",
+              "color": "#7b1113",
+              "fontSize": 15,
+              "bold": true
+            },
+            {
+              "id": "el-7",
+              "type": "shape",
+              "shapeKind": "rect",
+              "x": 510,
+              "y": 120,
+              "w": 205,
+              "h": 190,
+              "text": "SILVER · ₱25,000\nJudge Seat\nStage Branding\nSwag Distribution",
+              "bg": "#f7f3f3",
+              "color": "#1a1111",
+              "fontSize": 15,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": "sl-3",
+          "title": "Reach & Impact",
+          "notes": "Share past year conversion numbers.",
+          "elements": [
+            {
+              "id": "el-8",
+              "type": "text",
+              "x": 60,
+              "y": 50,
+              "w": 580,
+              "h": 50,
+              "text": "Proven UP Diliman Talent Pipeline",
+              "fontSize": 28,
+              "bold": true,
+              "color": "#7b1113",
+              "bg": "transparent"
+            },
+            {
+              "id": "el-9",
+              "type": "shape",
+              "shapeKind": "circle",
+              "x": 90,
+              "y": 135,
+              "w": 170,
+              "h": 170,
+              "text": "600+\nSummit\nDelegates",
+              "bg": "#fdf2f2",
+              "color": "#7b1113",
+              "fontSize": 18,
+              "bold": true
+            },
+            {
+              "id": "el-10",
+              "type": "shape",
+              "shapeKind": "circle",
+              "x": 300,
+              "y": 135,
+              "w": 170,
+              "h": 170,
+              "text": "30\nMatcha & Ube Fest 2026\nTeams",
+              "bg": "#fdf2f2",
+              "color": "#7b1113",
+              "fontSize": 18,
+              "bold": true
+            },
+            {
+              "id": "el-11",
+              "type": "shape",
+              "shapeKind": "circle",
+              "x": 510,
+              "y": 135,
+              "w": 170,
+              "h": 170,
+              "text": "180+\nInternship\nResumes",
+              "bg": "#7b1113",
+              "color": "#ffffff",
+              "fontSize": 18,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "memberSchedules": [
+    {
+      "id": "sch-1",
+      "memberId": "u-liam",
+      "departmentId": "marketing",
+      "title": "Sponsor Follow-Up Calls",
+      "date": "2026-12-03",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "category": "Org Meeting"
+    },
+    {
+      "id": "sch-2",
+      "memberId": "u-chloe",
+      "departmentId": "marketing",
+      "title": "BA 170 Marketing Analytics Class",
+      "date": "2026-12-03",
+      "startTime": "13:00",
+      "endTime": "14:30",
+      "category": "Class"
+    },
+    {
+      "id": "sch-3",
+      "memberId": "u-chloe",
+      "departmentId": "marketing",
+      "title": "Career Fair Deck Revisions",
+      "date": "2026-12-04",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "category": "Task Focus"
+    },
+    {
+      "id": "sch-4",
+      "memberId": "u-marcus",
+      "departmentId": "finance",
+      "title": "Treasury & Liquidation Sync",
+      "date": "2026-12-03",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "category": "Org Meeting"
+    },
+    {
+      "id": "sch-5",
+      "memberId": "u-sofia",
+      "departmentId": "finance",
+      "title": "BA 115 Financial Accounting Class",
+      "date": "2026-12-03",
+      "startTime": "14:30",
+      "endTime": "16:00",
+      "category": "Class"
+    },
+    {
+      "id": "sch-6",
+      "memberId": "u-sofia",
+      "departmentId": "finance",
+      "title": "OR Verification & Petty Cash Audit",
+      "date": "2026-12-05",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "category": "Task Focus"
+    },
+    {
+      "id": "sch-7",
+      "memberId": "u-enzo",
+      "departmentId": "hr",
+      "title": "Batch 2 Applicant Screening",
+      "date": "2026-12-03",
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "category": "Task Focus"
+    },
+    {
+      "id": "sch-8",
+      "memberId": "u-miah",
+      "departmentId": "hr",
+      "title": "HR Interview Panel Prep",
+      "date": "2026-12-04",
+      "startTime": "11:00",
+      "endTime": "12:30",
+      "category": "Org Meeting"
+    },
+    {
+      "id": "sch-9",
+      "memberId": "u-noah",
+      "departmentId": "operations",
+      "title": "Sunken Garden Stage Walkthrough",
+      "date": "2026-12-03",
+      "startTime": "09:00",
+      "endTime": "11:00",
+      "category": "Event Shift"
+    },
+    {
+      "id": "sch-10",
+      "memberId": "u-dana",
+      "departmentId": "operations",
+      "title": "Academic Oval Fun Run Marshaling Sync",
+      "date": "2026-12-04",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "category": "Org Meeting"
+    },
+    {
+      "id": "sch-11",
+      "memberId": "u-ethan",
+      "departmentId": "operations",
+      "title": "Vendor Booth Layout Mapping",
+      "date": "2026-12-05",
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "category": "Task Focus"
+    },
+    {
+      "id": "sch-12",
+      "memberId": "u-aria",
+      "departmentId": "creatives",
+      "title": "UP Fair & BACBACAN Pubmat Sprint",
+      "date": "2026-12-03",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "category": "Task Focus"
+    }
+  ]
+}
